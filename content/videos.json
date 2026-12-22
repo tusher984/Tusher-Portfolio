@@ -1,5 +1,12 @@
 {
+  "intro": "Field reporting, document-backed video stories, and environmental investigations across Bangladesh.",
   "items": [
+    {
+      "youtube_id": "https://www.youtube.com/watch?v=du9CmNkJ278",
+      "title": "Mini-packs are cheap. At what cost?",
+      "description": "The economics that make sachets affordable for consumers also make them difficult to recycle",
+      "year": "2026"
+    },
     {
       "title": "Permission to seek justice",
       "description": "Many families of martyrs in the July 2024 coup have been repeatedly rejected by police stations for two years after filing cases simply because the police were named in the chargesheet. Bangladesh Protest Archive has reviewed such complaints. They found at least seven families in Uttara who are still seeking justice for their loved ones.",
@@ -36,6 +43,5 @@
       "description": "On the one hand, buildings built at a cost of crores of taka are falling into disrepair, while on the other hand, the authorities are getting worried after some buildings are built without permission. Construction is stalled for years. In the midst of such irregularities, it seems that the implementation of one project after another is only filling the pockets of a class of unscrupulous groups.",
       "year": "2024"
     }
-  ],
-  "intro": "Field reporting, document-backed video stories, and environmental investigations across Bangladesh."
+  ]
 }
