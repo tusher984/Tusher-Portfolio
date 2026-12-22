@@ -3,7 +3,6 @@
   "categories": [
     "Environment",
     "Urban life",
-    "Portraits",
     "Reportage",
     "Culture",
     "Wildlife",
@@ -25,7 +24,7 @@
       "caption": "A mother and her two children on the footpath after dark.",
       "location": "",
       "year": "",
-      "category": "Portraits"
+      "category": "Urban life"
     },
     {
       "image": "assets/img/street-boat-race.jpg",
@@ -44,12 +43,12 @@
       "category": "Reportage"
     },
     {
-      "image": "assets/img/street-orange-cloth.jpg",
-      "title": "A worker standing between long lengths of orange fabric hung up to dry",
-      "caption": "Between walls of orange cloth.",
+      "image": "assets/img/photo-aerial-mustard-fields.jpg",
+      "title": "Aerial view of yellow mustard and green crop fields around an oval pond, a dirt track winding through",
+      "caption": "A patchwork of mustard fields around a pond.",
       "location": "",
       "year": "",
-      "category": "Reportage"
+      "category": "Aerial"
     },
     {
       "image": "assets/img/street-fire-aftermath.jpg",
@@ -73,7 +72,7 @@
       "caption": "Lessons on a mat by the tin wall.",
       "location": "",
       "year": "2021",
-      "category": "Portraits"
+      "category": "Urban life"
     },
     {
       "image": "assets/img/photo-garland-seller.jpg",
@@ -90,14 +89,6 @@
       "location": "",
       "year": "2021",
       "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-aerial-mustard-fields.jpg",
-      "title": "Aerial view of yellow mustard and green crop fields around an oval pond, a dirt track winding through",
-      "caption": "A patchwork of mustard fields around a pond.",
-      "location": "",
-      "year": "",
-      "category": "Aerial"
     },
     {
       "image": "assets/img/photo-aerial-cattle-herd.jpg",
@@ -177,7 +168,7 @@
       "caption": "A woman and child watch the fishers work the shallows.",
       "location": "Narayanganj",
       "year": "2025",
-      "category": "Portraits"
+      "category": "Urban life"
     },
     {
       "image": "assets/img/dji_20251110120523_0104_d_1.jpg",
@@ -305,7 +296,7 @@
       "caption": "A tea break on the saddle.",
       "location": "",
       "year": "2021",
-      "category": "Portraits"
+      "category": "Urban life"
     },
     {
       "image": "assets/img/photo-macaque-and-infant.jpg",
@@ -772,14 +763,6 @@
       "category": "Fashion"
     },
     {
-      "image": "assets/img/fashion-du-38.jpg",
-      "title": "Fashion portrait: resting against an old tree",
-      "caption": "Resting against an old tree.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
       "image": "assets/img/fashion-du-66.jpg",
       "title": "Fashion portrait: at the window of a red bus",
       "caption": "At the window of a red bus.",
@@ -914,6 +897,182 @@
       "location": "",
       "year": "2026",
       "category": "Fashion"
+    },
+    {
+      "image": "assets/img/photo-boat-race-red.jpg",
+      "title": "Rowers in red shirts paddling a long racing boat past a crowded bank",
+      "caption": "Oars in red.",
+      "location": "",
+      "year": "2021",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-boat-race-splash.jpg",
+      "title": "Rowers in orange raising their oars amid splashing water and a packed crowd",
+      "caption": "Spray and shouting at the finish.",
+      "location": "",
+      "year": "2021",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-boat-race-green.jpg",
+      "title": "A crew in green driving a racing boat across the river",
+      "caption": "One stroke, together.",
+      "location": "",
+      "year": "2021",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-muharram-standards.jpg",
+      "title": "Tall embroidered black standards carried through a narrow city street",
+      "caption": "Standards raised in the procession.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-muharram-emblem.jpg",
+      "title": "A golden processional emblem hung with white flower garlands",
+      "caption": "Garlands on a golden emblem.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-muharram-white-horse.jpg",
+      "title": "A white horse led through a crowded street before a red gateway",
+      "caption": "A white horse in the crowd.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-muharram-child.jpg",
+      "title": "A child in green with an inscribed headband sitting on an adult’s shoulders",
+      "caption": "A small mourner in green.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-muharram-shoulders.jpg",
+      "title": "A boy riding on a man’s shoulders in a procession",
+      "caption": "Above the crowd.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-boishakh-rooster.jpg",
+      "title": "A large red rooster float and painted masks above a festival crowd",
+      "caption": "A giant rooster and painted masks.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-boishakh-police-horse.jpg",
+      "title": "Close view of a police horse in ceremonial tack during a parade",
+      "caption": "A mounted police horse.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-weaver.jpg",
+      "title": "A craftsman working, framed by the open weave of a cane piece",
+      "caption": "The weaver, seen through the weave.",
+      "location": "",
+      "year": "",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-sky-lantern.jpg",
+      "title": "Hands holding a flame under a red paper sky lantern in the dark",
+      "caption": "Lighting a sky lantern.",
+      "location": "",
+      "year": "",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-dancers.jpg",
+      "title": "Black and white view of classical dancers performing",
+      "caption": "Dancers on stage.",
+      "location": "",
+      "year": "",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-old-mosque.jpg",
+      "title": "An old brick mosque with small domes among trees",
+      "caption": "Old brick, blue sky.",
+      "location": "",
+      "year": "",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-tiled-mosque.jpg",
+      "title": "A long arcade covered in patterned tile work",
+      "caption": "A corridor of tiles.",
+      "location": "",
+      "year": "2021",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-ducks-gold.jpg",
+      "title": "Two ducks on rippled water lit gold, one spreading its wings",
+      "caption": "Ducks on golden water.",
+      "location": "",
+      "year": "2020",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-cormorant.jpg",
+      "title": "A dark waterbird standing on a green mudflat beside a wide river",
+      "caption": "A waterbird on the flats.",
+      "location": "",
+      "year": "2020",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-macaque-grass.jpg",
+      "title": "A macaque sitting upright on grass at dusk",
+      "caption": "A macaque in the clearing.",
+      "location": "",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-macaque-driftwood.jpg",
+      "title": "A macaque resting among piled driftwood",
+      "caption": "Among the driftwood.",
+      "location": "",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-macaque-forest-floor.jpg",
+      "title": "A macaque sitting on leaf litter between young plants",
+      "caption": "On the forest floor.",
+      "location": "",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-deer-antler.jpg",
+      "title": "A spotted deer with an antler looking towards the camera",
+      "caption": "One antler, close.",
+      "location": "",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-bird-bare-branch.jpg",
+      "title": "Silhouette of a bird perched on a bare branch against an orange and blue sky",
+      "caption": "A bird against the evening sky.",
+      "location": "",
+      "year": "2026",
+      "category": "Wildlife"
     }
   ]
 }
