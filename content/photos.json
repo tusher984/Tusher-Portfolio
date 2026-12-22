@@ -4,7 +4,9 @@
     "Environment",
     "Urban life",
     "Portraits",
-    "Reportage"
+    "Reportage",
+    "Culture",
+    "Wildlife"
   ],
   "items": [
     {
@@ -102,6 +104,334 @@
       "location": "Dhaka",
       "year": "2025",
       "category": "Urban life"
+    },
+    {
+      "image": "assets/img/street-fire-aftermath.jpg",
+      "title": "Firefighters and a crowd on a smoke-filled street strewn with debris and red fire hoses",
+      "caption": "After the fire, hoses still running.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-train-bus-crash.jpg",
+      "title": "A crumpled bus against the front of a railway locomotive at night",
+      "caption": "A locomotive and the bus it struck.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-chimneys.jpg",
+      "title": "A skyline of industrial chimneys releasing dark smoke into an orange sky",
+      "caption": "Chimneys, smoke and birds.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-vessels-orange-river.jpg",
+      "title": "Cargo vessels moored in clusters on a river in orange haze, transmission towers behind",
+      "caption": "Vessels at anchor under an orange sky.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-boat-from-above.jpg",
+      "title": "Overhead view of a small wooden boat with household things aboard on brown water",
+      "caption": "One boat, seen from above.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-boats-waterfront.jpg",
+      "title": "Wooden rowing boats moored together on a river facing a dense city waterfront",
+      "caption": "Rowing boats crowd the near bank.",
+      "location": "",
+      "year": "2021",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/street-boat-race.jpg",
+      "title": "A long racing boat full of rowers on a river with brick-kiln chimneys on the far bank",
+      "caption": "Racing boat, chimneys behind.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-paddy-planting.jpg",
+      "title": "A farmer bending to plant rice seedlings in a flooded paddy field",
+      "caption": "Planting rice in the flooded field.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-harvest.jpg",
+      "title": "Three men cutting ripe paddy by hand in a golden field",
+      "caption": "Harvest, stalk by stalk.",
+      "location": "",
+      "year": "2021",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-date-palm.jpg",
+      "title": "A man high on a date palm trunk with a clay pot hanging below him",
+      "caption": "Climbing for date sap.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-brick-porter.jpg",
+      "title": "A porter balancing a basket of bricks on his head in front of a yellow ship hull",
+      "caption": "Bricks, carried on the head.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-welder.jpg",
+      "title": "A welder behind a hand shield, sparks flying in a dark workshop",
+      "caption": "Sparks in the dark.",
+      "location": "",
+      "year": "2021",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-orange-cloth.jpg",
+      "title": "A worker standing between long lengths of orange fabric hung up to dry",
+      "caption": "Between walls of orange cloth.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-scrap-worker.jpg",
+      "title": "A man crouching to work on metal parts among stacks of scrap",
+      "caption": "At work among scrap metal.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/street-street-sweeper.jpg",
+      "title": "A woman in pink sweeping a wide city road with a long broom in hazy light",
+      "caption": "Sweeping the empty road.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/street-fruit-seller.jpg",
+      "title": "An elderly fruit seller with a white beard in front of red Bengali wall lettering",
+      "caption": "A fruit seller against a painted wall.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/street-waiting-traveller.jpg",
+      "title": "A man sitting on the floor of a crowded waiting hall behind a camouflage-print bag",
+      "caption": "Waiting, with the bag held close.",
+      "location": "",
+      "year": "2022",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/street-rickshaw-tea.jpg",
+      "title": "A rickshaw puller in a checked headcloth holding a small glass of tea",
+      "caption": "A tea break on the saddle.",
+      "location": "",
+      "year": "2021",
+      "category": "Portraits"
+    },
+    {
+      "image": "assets/img/street-lessons-outside.jpg",
+      "title": "A woman seated on a mat guiding two children as they write, a corrugated tin wall behind",
+      "caption": "Lessons on a mat by the tin wall.",
+      "location": "",
+      "year": "2021",
+      "category": "Portraits"
+    },
+    {
+      "image": "assets/img/photo-macaque-and-infant.jpg",
+      "title": "A rhesus macaque sitting with an infant clinging to its chest, dark forest behind",
+      "caption": "A macaque holds its infant close.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-spotted-deer.jpg",
+      "title": "Close view of a spotted deer turning its head",
+      "caption": "A spotted deer, looking back.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-crocodile.jpg",
+      "title": "A crocodile with its mouth open, lying in green water",
+      "caption": "Jaws open at the surface.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-fiddler-crabs.jpg",
+      "title": "Two small red crabs and root tips on a grey mudflat",
+      "caption": "Two red crabs on the mud.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-tree-in-flood.jpg",
+      "title": "A lone tree standing in wide brown floodwater under a cloudy sky",
+      "caption": "A tree standing in brown water.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-driftwood-shore.jpg",
+      "title": "A weathered trunk rising from the surf, stumps in the water and dark rain clouds",
+      "caption": "A dead trunk against a storm sky.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-grassland.jpg",
+      "title": "Grassland with patches of white-flowering grass, palms and dense forest behind",
+      "caption": "White grass in the green.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-bottle-on-forest-floor.jpg",
+      "title": "A crushed green plastic bottle lying among dead leaves",
+      "caption": "A plastic bottle on the forest floor.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-sandal-in-forest.jpg",
+      "title": "A pink rubber sandal among wet leaves and sticks",
+      "caption": "A sandal left behind.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-drain-cleaner.jpg",
+      "title": "A man standing chest-deep in a drain, pulling out black sludge and plastic waste",
+      "caption": "Clearing a drain by hand.",
+      "location": "",
+      "year": "2026",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-platform-and-train.jpg",
+      "title": "An older man seen from behind, facing a green Bangladesh Railway coach",
+      "caption": "Watching the train from the platform.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-station-wheelchair.jpg",
+      "title": "A seated figure beside an empty wheelchair on a shaded railway platform",
+      "caption": "Waiting beside an empty wheelchair.",
+      "location": "",
+      "year": "2026",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-night-ride.jpg",
+      "title": "A motorcycle carrying riders and large sacks, blurred city lights behind",
+      "caption": "Loaded up, riding through the night.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-procession-headband.jpg",
+      "title": "A woman in a black veil and lettered headband looking out from a crowd",
+      "caption": "A mourner in the procession.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-procession-trumpet.jpg",
+      "title": "An older man playing a trumpet among marchers",
+      "caption": "A trumpet in the procession.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-procession-banner.jpg",
+      "title": "A white banner with red lettering waving above a dense crowd in a city street",
+      "caption": "A banner raised over the crowd.",
+      "location": "",
+      "year": "2026",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-rooftops.jpg",
+      "title": "Overhead view of tightly packed rusted and coloured tin rooftops",
+      "caption": "Rooftops packed edge to edge.",
+      "location": "",
+      "year": "2025",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-memorial-from-above.jpg",
+      "title": "Aerial view of the National Martyrs’ Memorial, its red walkways and pools ringed by trees",
+      "caption": "The National Martyrs’ Memorial from above.",
+      "location": "",
+      "year": "2025",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-sail-in-fog.jpg",
+      "title": "A small boat with a red and black sail on still water in blue haze",
+      "caption": "A patched sail in the haze.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-plastic-sorter.jpg",
+      "title": "A worker in a mask and yellow vest sorting plastic film in a heap of waste",
+      "caption": "Sorting plastic, piece by piece.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-bottle-yard.jpg",
+      "title": "A large spread of used plastic bottles in an open recycling yard",
+      "caption": "A yard filled with bottles.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-waste-by-water.jpg",
+      "title": "A mound of rubbish beside water hyacinth, a floating clearing machine behind",
+      "caption": "Waste piled up to the water.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
     }
   ]
 }
