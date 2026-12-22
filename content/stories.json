@@ -6,7 +6,17 @@
       "outlet": "Netra News",
       "format": "Interactive",
       "date": "2025-10-25",
-      "url": "https://interactive.netra.news/bangladesh-fire-incidents/"
+      "url": "https://interactive.netra.news/bangladesh-fire-incidents/",
+      "image": "https://interactive.netra.news/bangladesh-fire-incidents/assets/photos/image.webp"
+    },
+    {
+      "title": "Mini-packs are cheap. At what cost?",
+      "standfirst": "The economics that make sachets affordable for consumers also make them difficult to recycle.",
+      "outlet": "Netra News",
+      "format": "Report",
+      "date": "2026-12-13",
+      "url": "https://netra.news/2026/mini-packs-are-cheap-at-what-cost/",
+      "image": "https://netra.news/og-image/?src=https%3A%2F%2Fnetra.news%2Fcontent%2Fimages%2F2026%2F12%2Fdrain-worker.webp"
     },
     {
       "title": "Why Dhaka's waterways matter more than flyovers",
@@ -14,7 +24,8 @@
       "outlet": "Netra News",
       "format": "Report",
       "date": "2026-03-22",
-      "url": "https://netra.news/2026/dhakas-waterways-matter-more/"
+      "url": "https://netra.news/2026/dhakas-waterways-matter-more/",
+      "image": "https://netra.news/og-image/?src=https%3A%2F%2Fnetra.news%2Fcontent%2Fimages%2F2026%2F03%2FDhaka-birds-eye-view-Gulshan.jpg"
     },
     {
       "title": "The bridge that broke the river",
@@ -22,7 +33,8 @@
       "outlet": "Netra News",
       "format": "Report",
       "date": "2025-12-24",
-      "url": "https://netra.news/2025/the-bridge-that-broke-the-river/"
+      "url": "https://netra.news/2025/the-bridge-that-broke-the-river/",
+      "image": "https://netra.news/og-image/?src=https%3A%2F%2Fnetra.news%2Fcontent%2Fimages%2F2025%2F12%2FThe-_Man-Made-Desert_-Upstream.jpg"
     },
     {
       "title": "The women the Family Card system could not reach",
@@ -30,7 +42,8 @@
       "outlet": "Netra News",
       "format": "Report",
       "date": "2026-06-14",
-      "url": "https://netra.news/2026/the-women-the-family-card-system-could-not-reach/"
+      "url": "https://netra.news/2026/the-women-the-family-card-system-could-not-reach/",
+      "image": "https://netra.news/og-image/?src=https%3A%2F%2Fnetra.news%2Fcontent%2Fimages%2F2026%2F06%2Fvox.00_00_42_09.Still007.jpg"
     },
     {
       "title": "Faced with fuel shortage, Bangladesh's motorists turn to cooking gas",
@@ -38,7 +51,8 @@
       "outlet": "Netra News",
       "format": "Report",
       "date": "2026-04-14",
-      "url": "https://netra.news/2026/bangladeshs-motorists-turn-to-cooking-gas/"
+      "url": "https://netra.news/2026/bangladeshs-motorists-turn-to-cooking-gas/",
+      "image": "https://netra.news/og-image/?src=https%3A%2F%2Fnetra.news%2Fcontent%2Fimages%2F2026%2F04%2FLPG.00_00_59_01.Still001.png"
     }
   ]
 }

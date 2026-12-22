@@ -2,9 +2,33 @@
   "intro": "Field reporting, document-backed video stories, and environmental investigations across Bangladesh.",
   "items": [
     {
+      "youtube_id": "https://www.youtube.com/watch?v=_eqgQBNDV-Y",
+      "title": "The last address",
+      "description": "Tanmoy, 30, digs graves. He began as a teenager, learning the work at his grandfather's side, and every day of digging brings him face to face with new experiences.",
+      "year": "2026"
+    },
+    {
       "youtube_id": "https://www.youtube.com/watch?v=du9CmNkJ278",
       "title": "Mini-packs are cheap. At what cost?",
       "description": "The economics that make sachets affordable for consumers also make them difficult to recycle",
+      "year": "2026"
+    },
+    {
+      "youtube_id": "https://www.youtube.com/watch?v=7Mow6Gjsslc",
+      "title": "Pots on the pavement",
+      "description": "Most of Dhaka's office workers and labourers eat lunch at footpath eateries and mobile food stalls.",
+      "year": "2026"
+    },
+    {
+      "youtube_id": "https://www.youtube.com/watch?v=beFuku4jPGY",
+      "title": "Channel One's accreditation cancelled",
+      "description": "What do the obstacles to news gathering at the Prime Minister's Office signal?",
+      "year": "2026"
+    },
+    {
+      "youtube_id": "https://www.youtube.com/watch?v=2fnd1JiKXIE",
+      "title": "Behind the glass wall",
+      "description": "The guards who protect the country's ATM booths risk their lives, and are also denied their rightful entitlements.",
       "year": "2026"
     },
     {
@@ -30,6 +54,12 @@
       "title": "Plastic - The waste that has no death",
       "year": "2023",
       "description": "Plastic pollution is increasing at an increasing rate in the world. Every day, various parts of nature are being damaged. Despite various steps, programs and plans, effective solutions have not yet been implemented to protect the environment. Experts believe that adopting alternatives to the use of contaminated plastic is now the only way to protect the environment."
+    },
+    {
+      "youtube_id": "https://www.youtube.com/watch?v=6Xsfq8QJHp8",
+      "title": "Dark roads, a haven for criminals, and rising accidents",
+      "description": "Roads and highways have improved greatly in recent years, but a lack of proper street lighting leaves drivers and passengers exposed to extortionists and robbers in the dark. (Somoy TV)",
+      "year": "2024"
     },
     {
       "youtube_id": "https://www.youtube.com/watch?v=X7UP6Zht1s4",

@@ -170,7 +170,7 @@
     setText('#footer-right', footer.right);
 
     const year = $('#year');
-    if (year) year.textContent = String(new Date().getFullYear());
+    if (year) year.textContent = String(Math.max(2027, new Date().getFullYear()));
   }
 
   function renderSEO(site) {
@@ -274,6 +274,11 @@
   };
   const ctaLabel = (format) => CTA[clean(format).toLowerCase()] || 'Read the story';
 
+  /* Decorative: the headline beside it already says what the story is. */
+  const storyImage = (story) => has(story.image)
+    ? `<img class="story-img" src="${esc(media(story.image))}" alt="" loading="lazy" decoding="async">`
+    : '';
+
   /* The first story in stories.json is the lead. Reordering in the dashboard is
      all it takes to change which one that is. */
   const storyLede = (story) => {
@@ -281,6 +286,7 @@
     const tag = url ? 'a' : 'div';
     return `
       <${tag} class="lede"${url ? linkAttrs(url) : ''} data-reveal>
+        ${storyImage(story)}
         <div class="lede-slug">
           ${has(story.outlet) ? `<span class="slug-outlet">${esc(story.outlet)}</span>` : ''}
           ${storyDate(story.date, '')}
@@ -308,6 +314,7 @@
             <h3${langAttr(story.title)}>${esc(story.title)}</h3>
             <p${langAttr(story.standfirst)}>${esc(story.standfirst)}</p>
           </div>
+          ${storyImage(story)}
           ${url
             ? '<div class="index-go" aria-hidden="true">&rarr;</div>'
             : '<div class="index-pending">Pending</div>'}
@@ -328,9 +335,10 @@
       (rest.length ? `\n<div class="index-list">${rest.map(storyRow).join('')}\n</div>` : ''));
   }
   /* ------------------------------------------------------------- photography */
-  /* Five is one full row of the homepage strip, and the video row below it uses
-     the same number. The gallery and video pages show everything. */
-  const STRIP_COUNT = 5;
+  /* Videos show the first four on the homepage; photos show the best ten, so
+     the first ten in photos.json are the picks. The full pages show everything. */
+  const VIDEO_STRIP_COUNT = 4;
+  const PHOTO_STRIP_COUNT = 10;
 
   const photoList = (photos) => rows(photos.items, ['image', 'src', 'url', 'title'])
     .map((photo) => {
@@ -363,7 +371,7 @@
     /* Each frame on the homepage is a link through to the gallery — which is
        exactly what happens with JavaScript off, too. */
     const href = has(head.link_url) ? clean(head.link_url) : 'photos.html';
-    setHTML('#photo-strip', items.slice(0, STRIP_COUNT).map((photo) => `
+    setHTML('#photo-strip', items.slice(0, PHOTO_STRIP_COUNT).map((photo) => `
       <a class="frame" href="${esc(href)}">${frameInner(photo, STRIP_SIZES)}
       </a>`).join(''));
   }
@@ -424,7 +432,7 @@
 
     const items = videoList(videos);
     if (!items.length) return;
-    setHTML('#video-strip', items.slice(0, STRIP_COUNT).map((video) => videoCard(video, false)).join(''));
+    setHTML('#video-strip', items.slice(0, VIDEO_STRIP_COUNT).map((video) => videoCard(video, false)).join(''));
   }
   /* --------------------------------------------------------------- experience */
   function renderExperience(site, experience) {
@@ -534,6 +542,11 @@
     }
   }
   /* ------------------------------------------------- photography page (grid) */
+  /* Studio work sits behind its own filter so "All" stays documentary. */
+  const NOT_IN_ALL = 'Fashion';
+  /* Mixed shapes leave ragged columns, so this filter gets equal tiles. The
+     lightbox still shows each frame uncropped. */
+  const EVEN_GRID = 'Aerial';
   function renderGalleryPage(photos) {
     const grid = $('#masonry');
     if (!grid) return;
@@ -555,7 +568,8 @@
         .join('');
     }
 
-    let shown = all;
+    const everyday = all.filter((photo) => photo.category !== NOT_IN_ALL);
+    let shown = everyday;
     const count = $('#gallery-count');
 
     const paint = () => {
@@ -577,12 +591,13 @@
         const button = event.target.closest('[data-filter]');
         if (!button) return;
         const value = button.dataset.filter;
-        shown = value ? all.filter((photo) => photo.category === value) : all;
+        shown = value ? all.filter((photo) => photo.category === value) : everyday;
         $$('.filter', filters).forEach((el) => {
           const on = el === button;
           el.classList.toggle('is-on', on);
           el.setAttribute('aria-pressed', String(on));
         });
+        grid.classList.toggle('masonry--even', value === EVEN_GRID);
         paint();
       });
     }

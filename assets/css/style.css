@@ -410,6 +410,13 @@ main > .section > .wrap > .eyebrow::before {
 .lede:hover .lede-go .arrow { transform: translateX(3px); }
 .lede .lede-go .arrow { transition: transform var(--dur) var(--ease); }
 
+.story-img {
+  display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover;
+  background: var(--wash-2); border-radius: var(--r);
+}
+.lede .story-img { float: right; width: 220px; margin: 0 0 1rem 1.5rem; }
+.index-row:has(.story-img) { grid-template-columns: 200px 1fr 150px auto; }
+
 .index-list { border-top: 1px solid var(--rule); }
 .index-row {
   position: relative; display: grid; grid-template-columns: 200px 1fr auto;
@@ -464,6 +471,9 @@ a.index-row:hover .index-go, a.index-row:focus-visible .index-go { opacity: 1; t
   .index-slug .slug-outlet, .index-slug .slug-date { display: inline; }
   .index-slug .slug-date::before { content: " · "; }
   .index-go { display: none; }
+  .lede .story-img { width: 96px; margin-left: 1rem; }
+  .index-row:has(.story-img) { grid-template-columns: 1fr 96px; }
+  .index-row:has(.story-img) .index-slug { grid-column: 1 / -1; }
 }
 
 /* ========================================================================
@@ -486,6 +496,12 @@ a.index-row:hover .index-go, a.index-row:focus-visible .index-go { opacity: 1; t
   gap: clamp(0.4rem, 0.9vw, 0.8rem);
 }
 .masonry { columns: 3 260px; column-gap: clamp(0.85rem, 1.6vw, 1.25rem); }
+.masonry.masonry--even {
+  columns: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1.6vw, 1.25rem);
+}
+.masonry--even .frame { margin: 0; aspect-ratio: 4 / 3; }
+.masonry--even .frame img { height: 100%; object-fit: cover; }
 
 .frame {
   position: relative; display: block; width: 100%; padding: 0; border: 0;
@@ -522,10 +538,10 @@ a.frame { color: inherit; text-decoration: none; }
   font-family: var(--mono); font-size: var(--fs-mono); letter-spacing: 0.08em;
   text-transform: uppercase; color: rgb(255 255 255 / 0.75);
 }
-/* Below this, five across would be smaller than a thumbnail. Three is about the
-   size a phone's own gallery uses; the fifth photograph starts a second row. */
+/* Below this, five across would be smaller than a thumbnail. Two across keeps
+   the ten picks in even rows. */
 @media (max-width: 640px) {
-  .photo-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .photo-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .masonry { columns: 2 130px; }
 }
 
@@ -618,11 +634,11 @@ a.video-card:hover h3, a.video-card:focus-visible h3 { color: var(--signal-deep)
 .video-card .v-desc { color: var(--muted); font-size: var(--fs-small); margin: 0; }
 
 /* The homepage row of five, to match the photography strip above it. The
-   thumbnail is already 16:9 whatever YouTube returns; what makes five cards
+   thumbnail is already 16:9 whatever YouTube returns; what makes four cards
    read as one row is the title and teaser being cut to a fixed number of
    lines, so every card is the same height. The video page keeps the wide cards
    and the description in full. */
-#video-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(0.9rem, 1.6vw, 1.5rem); }
+#video-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(0.9rem, 1.6vw, 1.5rem); }
 #video-strip .video-card h3 { font-size: 1rem; line-height: 1.35; margin-top: 0.8rem; }
 #video-strip .v-meta { margin-bottom: 0.45rem; }
 #video-strip .video-card h3, #video-strip .v-desc {
@@ -631,8 +647,7 @@ a.video-card:hover h3, a.video-card:focus-visible h3 { color: var(--signal-deep)
 #video-strip .video-card h3 { -webkit-line-clamp: 2; line-clamp: 2; }
 #video-strip .v-desc { -webkit-line-clamp: 3; line-clamp: 3; }
 #video-strip .play span { width: 40px; height: 40px; }
-@media (max-width: 1000px) { #video-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 720px)  { #video-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1000px) { #video-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 460px)  {
   /* One card per row again, so nothing needs cutting. */
   #video-strip { grid-template-columns: 1fr; gap: 1.75rem; }
