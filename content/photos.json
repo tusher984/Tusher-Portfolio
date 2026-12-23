@@ -2,6 +2,9 @@
   "intro": "Documentary photography from assignments and personal work across Bangladesh — rivers, streets, and the people living alongside both.",
   "categories": [
     "Environment",
+    "Rivers",
+    "Rural life",
+    "Work",
     "Urban life",
     "Reportage",
     "Culture",
@@ -16,7 +19,7 @@
       "caption": "One boat, seen from above.",
       "location": "",
       "year": "2021",
-      "category": "Environment"
+      "category": "Rivers"
     },
     {
       "image": "assets/img/photo-river-splash.jpg",
@@ -24,7 +27,7 @@
       "caption": "Cooling off in the river.",
       "location": "",
       "year": "2020",
-      "category": "Environment"
+      "category": "Rivers"
     },
     {
       "image": "assets/img/photo-drain-cleaner.jpg",
@@ -40,7 +43,7 @@
       "caption": "Climbing for date sap.",
       "location": "",
       "year": "2021",
-      "category": "Environment"
+      "category": "Rural life"
     },
     {
       "image": "assets/img/dsc00258.jpg",
@@ -56,7 +59,7 @@
       "caption": "Planting rice in the flooded field.",
       "location": "",
       "year": "2021",
-      "category": "Environment"
+      "category": "Rural life"
     },
     {
       "image": "assets/img/photo-woman-blue-gate.jpg",
@@ -72,7 +75,7 @@
       "caption": "Cycling through winter fog.",
       "location": "",
       "year": "",
-      "category": "Environment"
+      "category": "Rural life"
     },
     {
       "image": "assets/img/street-welder.jpg",
@@ -80,7 +83,7 @@
       "caption": "Sparks in the dark.",
       "location": "",
       "year": "2021",
-      "category": "Reportage"
+      "category": "Work"
     },
     {
       "image": "assets/img/photo-sky-lantern.jpg",
@@ -91,49 +94,9 @@
       "category": "Culture"
     },
     {
-      "image": "assets/img/street-boat-race.jpg",
-      "title": "A long racing boat full of rowers on a river with brick-kiln chimneys on the far bank",
-      "caption": "Racing boat, chimneys behind.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/street-vessels-orange-river.jpg",
-      "title": "Cargo vessels moored in clusters on a river in orange haze, transmission towers behind",
-      "caption": "Vessels at anchor under an orange sky.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/found_17666552_14831059.jpg",
       "title": "A Bangladesh flag on a bamboo pole in front of a brick-kiln chimney trailing smoke across a grey sky",
       "caption": "The flag and the kiln, sharing the same sky.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/found_434612229_5121757.jpg",
-      "title": "A wooden plank gangway leaning against the freshly painted blue and yellow hull of a river launch",
-      "caption": "A plank and a repainted hull — the way aboard.",
-      "location": "Buriganga",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/ca11c107-ab37-4a41-a453-47734d0172db01.jpg",
-      "title": "Two wooden country boats moored on still water at sunrise, the sky mirrored around them",
-      "caption": "Still water doubling the sky.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/found_21147936_1336632-1-.jpg",
-      "title": "Two wooden boats in a narrow channel almost closed over by water hyacinth and overhanging trees",
-      "caption": "A channel water hyacinth has nearly closed.",
       "location": "",
       "year": "",
       "category": "Environment"
@@ -187,14 +150,6 @@
       "category": "Environment"
     },
     {
-      "image": "assets/img/photo-sail-in-fog.jpg",
-      "title": "A small boat with a red and black sail on still water in blue haze",
-      "caption": "A patched sail in the haze.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/photo-bottle-yard.jpg",
       "title": "A large spread of used plastic bottles in an open recycling yard",
       "caption": "A yard filled with bottles.",
@@ -219,51 +174,11 @@
       "category": "Environment"
     },
     {
-      "image": "assets/img/photo-brickfield.jpg",
-      "title": "A lone worker among long rows of bricks at a brickfield",
-      "caption": "Rows of drying bricks.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/photo-smokestacks.jpg",
       "title": "Black and white view of a cargo boat before a line of smoking chimneys",
       "caption": "Chimneys across the river.",
       "location": "",
       "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-mud-boys.jpg",
-      "title": "Two children covered in mud standing on wet flats",
-      "caption": "Waist deep in silt.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-river-jump.jpg",
-      "title": "A boy jumping from a riverbank",
-      "caption": "Mid-air over the water.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-paddy-walk.jpg",
-      "title": "Three farm workers walking along a bund beside flooded fields at sunset",
-      "caption": "Back from the paddy.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-boatman-gold.jpg",
-      "title": "A man crouched on the prow of a boat against glittering water",
-      "caption": "The boatman at dusk.",
-      "location": "",
-      "year": "",
       "category": "Environment"
     },
     {
@@ -275,35 +190,11 @@
       "category": "Environment"
     },
     {
-      "image": "assets/img/photo-blue-channel.jpg",
-      "title": "A long boat on a blue channel between pale sandbanks",
-      "caption": "A boat in the narrow channel.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-green-boat.jpg",
-      "title": "A small boat carrying a leafy plant on flat green water",
-      "caption": "Green on green.",
-      "location": "",
-      "year": "2025",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/photo-tree-tunnel.jpg",
       "title": "A straight road running through an arch of tall trees",
       "caption": "Under the canopy road.",
       "location": "",
       "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-landing-boats.jpg",
-      "title": "Many boats moored at a muddy landing beside a stone embankment",
-      "caption": "Boats drawn up at the landing.",
-      "location": "",
-      "year": "2025",
       "category": "Environment"
     },
     {
@@ -315,28 +206,92 @@
       "category": "Environment"
     },
     {
+      "image": "assets/img/street-vessels-orange-river.jpg",
+      "title": "Cargo vessels moored in clusters on a river in orange haze, transmission towers behind",
+      "caption": "Vessels at anchor under an orange sky.",
+      "location": "",
+      "year": "2021",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/found_434612229_5121757.jpg",
+      "title": "A wooden plank gangway leaning against the freshly painted blue and yellow hull of a river launch",
+      "caption": "A plank and a repainted hull — the way aboard.",
+      "location": "Buriganga",
+      "year": "2026",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/ca11c107-ab37-4a41-a453-47734d0172db01.jpg",
+      "title": "Two wooden country boats moored on still water at sunrise, the sky mirrored around them",
+      "caption": "Still water doubling the sky.",
+      "location": "",
+      "year": "",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/found_21147936_1336632-1-.jpg",
+      "title": "Two wooden boats in a narrow channel almost closed over by water hyacinth and overhanging trees",
+      "caption": "A channel water hyacinth has nearly closed.",
+      "location": "",
+      "year": "",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-sail-in-fog.jpg",
+      "title": "A small boat with a red and black sail on still water in blue haze",
+      "caption": "A patched sail in the haze.",
+      "location": "",
+      "year": "",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-river-jump.jpg",
+      "title": "A boy jumping from a riverbank",
+      "caption": "Mid-air over the water.",
+      "location": "",
+      "year": "",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-boatman-gold.jpg",
+      "title": "A man crouched on the prow of a boat against glittering water",
+      "caption": "The boatman at dusk.",
+      "location": "",
+      "year": "",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-blue-channel.jpg",
+      "title": "A long boat on a blue channel between pale sandbanks",
+      "caption": "A boat in the narrow channel.",
+      "location": "",
+      "year": "2021",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-green-boat.jpg",
+      "title": "A small boat carrying a leafy plant on flat green water",
+      "caption": "Green on green.",
+      "location": "",
+      "year": "2025",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-landing-boats.jpg",
+      "title": "Many boats moored at a muddy landing beside a stone embankment",
+      "caption": "Boats drawn up at the landing.",
+      "location": "",
+      "year": "2025",
+      "category": "Rivers"
+    },
+    {
       "image": "assets/img/photo-amber-river.jpg",
       "title": "Silhouettes of small fishing boats on a wide river under an orange sky",
       "caption": "Boats in the evening haze.",
       "location": "",
       "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-plough-pair.jpg",
-      "title": "A smiling farmer behind two yoked cattle, framed by maize leaves",
-      "caption": "Ploughing the wet field.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-plough-mud.jpg",
-      "title": "A farmer driving a pair of cattle through a flooded field",
-      "caption": "Turning the mud.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
+      "category": "Rivers"
     },
     {
       "image": "assets/img/photo-lift-net.jpg",
@@ -344,95 +299,7 @@
       "caption": "Lifting the net.",
       "location": "",
       "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/street-train-bus-crash.jpg",
-      "title": "A crumpled bus against the front of a railway locomotive at night",
-      "caption": "A locomotive and the bus it struck.",
-      "location": "",
-      "year": "",
-      "category": "Reportage"
-    },
-    {
-      "image": "assets/img/photo-aerial-mustard-fields.jpg",
-      "title": "Aerial view of yellow mustard and green crop fields around an oval pond, a dirt track winding through",
-      "caption": "A patchwork of mustard fields around a pond.",
-      "location": "",
-      "year": "",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/street-fire-aftermath.jpg",
-      "title": "Firefighters and a crowd on a smoke-filled street strewn with debris and red fire hoses",
-      "caption": "After the fire, hoses still running.",
-      "location": "",
-      "year": "",
-      "category": "Reportage"
-    },
-    {
-      "image": "assets/img/street-lessons-outside.jpg",
-      "title": "A woman seated on a mat guiding two children as they write, a corrugated tin wall behind",
-      "caption": "Lessons on a mat by the tin wall.",
-      "location": "",
-      "year": "2021",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-garland-seller.jpg",
-      "title": "A woman in a red headscarf holding strings of white flowers on a lit street at night",
-      "caption": "Garlands under the night lights.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-aerial-cattle-herd.jpg",
-      "title": "Aerial view of a large herd of cattle and a flock of smaller animals crossing green and ploughed fields beside mustard",
-      "caption": "A herd crossing the fields.",
-      "location": "",
-      "year": "",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/photo-aerial-boat-river-bend.jpg",
-      "title": "Aerial view of a single wooden boat tied to a sandbag embankment on a green river bend",
-      "caption": "One boat at the river bend.",
-      "location": "",
-      "year": "",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/photo-aerial-paddy-lone-tree.jpg",
-      "title": "Aerial view of deep green paddy fields divided by winding bunds, a single tree standing among them",
-      "caption": "A single tree among the paddy fields.",
-      "location": "",
-      "year": "",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/img_4020.jpg",
-      "title": "Aerial view of a tin-roofed house submerged to the eaves in floodwater, a wooden boat moored alongside",
-      "caption": "Floodwater up to the eaves. The boat tied alongside is the way in and the way out.",
-      "location": "",
-      "year": "",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/al-amin-tusher_01303043314_01.jpg",
-      "title": "Aerial view of sunlight scattering across a river channel, a single boat pulled up on the sandbar",
-      "caption": "One boat on the sandbar, where the water has dropped back.",
-      "location": "Jamuna",
-      "year": "2025",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/dji_fly_20251126_154338_0057_1764150443835_photo.jpg",
-      "title": "Aerial view of a lake threading between densely built blocks of Dhaka, high-rises on the horizon",
-      "caption": "Water still cuts a line through the density, from the air.",
-      "location": "Dhaka",
-      "year": "2025",
-      "category": "Aerial"
+      "category": "Rivers"
     },
     {
       "image": "assets/img/img_9482.jpg",
@@ -440,31 +307,7 @@
       "caption": "A woman and child watch the fishers work the shallows.",
       "location": "Narayanganj",
       "year": "2025",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/dji_20251110120523_0104_d_1.jpg",
-      "title": "Overhead view of three wooden boats moored against a silted, eroding riverbank beside a concrete-block revetment",
-      "caption": "Concrete blocks hold one stretch of bank. The silt beside them is going.",
-      "location": "",
-      "year": "2025",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/al-amin-tusher_01303043314_02.jpg",
-      "title": "A cyclist silhouetted on an embankment against a deep blue sky, eucalyptus trees on either side",
-      "caption": "Last light on the embankment road.",
-      "location": "",
-      "year": "",
-      "category": "Reportage"
-    },
-    {
-      "image": "assets/img/dsc04267.jpg",
-      "title": "A man in a black T-shirt raises his hand among a crowd of people dressed in black on a Dhaka street",
-      "caption": "Hands up in the crowd.",
-      "location": "Dhaka",
-      "year": "2025",
-      "category": "Urban life"
+      "category": "Rivers"
     },
     {
       "image": "assets/img/street-boats-waterfront.jpg",
@@ -472,7 +315,63 @@
       "caption": "Rowing boats crowd the near bank.",
       "location": "",
       "year": "2021",
-      "category": "Urban life"
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-hilsa-toss.jpg",
+      "title": "A man tossing a large fish from a boat in a spray of water",
+      "caption": "Unloading the catch.",
+      "location": "",
+      "year": "",
+      "category": "Rivers"
+    },
+    {
+      "image": "assets/img/photo-mud-boys.jpg",
+      "title": "Two children covered in mud standing on wet flats",
+      "caption": "Waist deep in silt.",
+      "location": "",
+      "year": "2021",
+      "category": "Rural life"
+    },
+    {
+      "image": "assets/img/photo-paddy-walk.jpg",
+      "title": "Three farm workers walking along a bund beside flooded fields at sunset",
+      "caption": "Back from the paddy.",
+      "location": "",
+      "year": "2021",
+      "category": "Rural life"
+    },
+    {
+      "image": "assets/img/photo-plough-pair.jpg",
+      "title": "A smiling farmer behind two yoked cattle, framed by maize leaves",
+      "caption": "Ploughing the wet field.",
+      "location": "",
+      "year": "",
+      "category": "Rural life"
+    },
+    {
+      "image": "assets/img/photo-plough-mud.jpg",
+      "title": "A farmer driving a pair of cattle through a flooded field",
+      "caption": "Turning the mud.",
+      "location": "",
+      "year": "",
+      "category": "Rural life"
+    },
+    {
+      "image": "assets/img/street-lessons-outside.jpg",
+      "title": "A woman seated on a mat guiding two children as they write, a corrugated tin wall behind",
+      "caption": "Lessons on a mat by the tin wall.",
+      "location": "",
+      "year": "2021",
+      "category": "Rural life"
+    },
+    {
+      "image": "assets/img/al-amin-tusher_01303043314_02.jpg",
+      "title": "A cyclist silhouetted on an embankment against a deep blue sky, eucalyptus trees on either side",
+      "caption": "Last light on the embankment road.",
+      "location": "",
+      "year": "",
+      "category": "Rural life"
     },
     {
       "image": "assets/img/street-harvest.jpg",
@@ -480,7 +379,15 @@
       "caption": "Harvest, stalk by stalk.",
       "location": "",
       "year": "2021",
-      "category": "Reportage"
+      "category": "Rural life"
+    },
+    {
+      "image": "assets/img/photo-brickfield.jpg",
+      "title": "A lone worker among long rows of bricks at a brickfield",
+      "caption": "Rows of drying bricks.",
+      "location": "",
+      "year": "2021",
+      "category": "Work"
     },
     {
       "image": "assets/img/street-brick-porter.jpg",
@@ -488,7 +395,7 @@
       "caption": "Bricks, carried on the head.",
       "location": "",
       "year": "",
-      "category": "Reportage"
+      "category": "Work"
     },
     {
       "image": "assets/img/street-scrap-worker.jpg",
@@ -496,7 +403,7 @@
       "caption": "At work among scrap metal.",
       "location": "",
       "year": "",
-      "category": "Urban life"
+      "category": "Work"
     },
     {
       "image": "assets/img/street-street-sweeper.jpg",
@@ -504,12 +411,132 @@
       "caption": "Sweeping the empty road.",
       "location": "",
       "year": "",
-      "category": "Urban life"
+      "category": "Work"
     },
     {
       "image": "assets/img/street-fruit-seller.jpg",
       "title": "An elderly fruit seller with a white beard in front of red Bengali wall lettering",
       "caption": "A fruit seller against a painted wall.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-plastic-sorter.jpg",
+      "title": "A worker in a mask and yellow vest sorting plastic film in a heap of waste",
+      "caption": "Sorting plastic, piece by piece.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-shoe-repairer.jpg",
+      "title": "A man sitting on the ground repairing a shoe at night",
+      "caption": "Still working after dark.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-balloon-seller-night.jpg",
+      "title": "A balloon seller sitting among motorcycles with a large bunch of balloons",
+      "caption": "Balloons above the night traffic.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-fuchka-stall.jpg",
+      "title": "A vendor in a blue hair cover on the phone inside a yellow-lit snack stall",
+      "caption": "The fuchka stall, lit yellow.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-weaver.jpg",
+      "title": "A craftsman working, framed by the open weave of a cane piece",
+      "caption": "The weaver, seen through the weave.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-park-vendor.jpg",
+      "title": "An elderly vendor with a cap arranging goods on a tray under trees",
+      "caption": "A vendor and his tray.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-pavement-trader.jpg",
+      "title": "A street vendor sitting with small bottles and bamboo poles against a painted wall",
+      "caption": "Trade against a painted wall.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-cargo-tricycle.jpg",
+      "title": "A man pushing a loaded cargo tricycle along a city road",
+      "caption": "A heavy load, pushed by hand.",
+      "location": "",
+      "year": "2026",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-vegetable-market.jpg",
+      "title": "Sellers and buyers around heaps of vegetables at a street market",
+      "caption": "Vegetables on the pavement.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-fish-seller.jpg",
+      "title": "A white-bearded fish seller sitting behind rows of fish",
+      "caption": "Waiting for buyers.",
+      "location": "",
+      "year": "2021",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-mirror-seller.jpg",
+      "title": "Framed mirrors for sale on a roadside wall, reflecting the street",
+      "caption": "A wall of mirrors.",
+      "location": "",
+      "year": "2021",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-boy-repair.jpg",
+      "title": "A boy soldering at a workbench under a single bulb",
+      "caption": "Small hands at a workbench.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-blacksmith.jpg",
+      "title": "A man in a checked headcloth working with metal tools on the ground",
+      "caption": "Tools laid out on the grass.",
+      "location": "",
+      "year": "2025",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-mist-vendor.jpg",
+      "title": "A vendor carrying a tray on their head along a misty path",
+      "caption": "First round of the morning.",
+      "location": "",
+      "year": "",
+      "category": "Work"
+    },
+    {
+      "image": "assets/img/photo-garland-seller.jpg",
+      "title": "A woman in a red headscarf holding strings of white flowers on a lit street at night",
+      "caption": "Garlands under the night lights.",
       "location": "",
       "year": "",
       "category": "Urban life"
@@ -531,44 +558,116 @@
       "category": "Urban life"
     },
     {
-      "image": "assets/img/photo-macaque-and-infant.jpg",
-      "title": "A rhesus macaque sitting with an infant clinging to its chest, dark forest behind",
-      "caption": "A macaque holds its infant close.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-spotted-deer.jpg",
-      "title": "Close view of a spotted deer turning its head",
-      "caption": "A spotted deer, looking back.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-crocodile.jpg",
-      "title": "A crocodile with its mouth open, lying in green water",
-      "caption": "Jaws open at the surface.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-fiddler-crabs.jpg",
-      "title": "Two small red crabs and root tips on a grey mudflat",
-      "caption": "Two red crabs on the mud.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
       "image": "assets/img/photo-platform-and-train.jpg",
       "title": "An older man seen from behind, facing a green Bangladesh Railway coach",
       "caption": "Watching the train from the platform.",
       "location": "",
       "year": "2026",
       "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-night-ride.jpg",
+      "title": "A motorcycle carrying riders and large sacks, blurred city lights behind",
+      "caption": "Loaded up, riding through the night.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-lane-walker.jpg",
+      "title": "An elderly man in white walking down a sunlit narrow street",
+      "caption": "Morning walk through the old lane.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-lane-rickshaw.jpg",
+      "title": "A man walking his cycle rickshaw through a narrow alley",
+      "caption": "Squeezing a rickshaw through.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-banyan-rest.jpg",
+      "title": "A man resting on a bench among hanging banyan roots",
+      "caption": "A pause under the banyan.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-train-roof.jpg",
+      "title": "A green and white train carrying passengers on its roof",
+      "caption": "Riding on the roof.",
+      "location": "",
+      "year": "2022",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-traffic-above.jpg",
+      "title": "Cars, rickshaws and three-wheelers packed across a road, seen from above",
+      "caption": "Gridlock from above.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-two-children.jpg",
+      "title": "Two young children standing side by side against an evening sky",
+      "caption": "Two friends at sunset.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-auto-stand.jpg",
+      "title": "A row of green three-wheelers parked along a roadside",
+      "caption": "Waiting at the stand.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-city-sunset.jpg",
+      "title": "A low sun over a dense skyline of rooftops and trees",
+      "caption": "The town at sundown.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-rain-carts.jpg",
+      "title": "Two loaded carts on a rain-swept road seen from above",
+      "caption": "Colour in the downpour.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-horse-rider.jpg",
+      "title": "A shirtless boy riding a brown horse on a road",
+      "caption": "Riding bareback through town.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/street-train-bus-crash.jpg",
+      "title": "A crumpled bus against the front of a railway locomotive at night",
+      "caption": "A locomotive and the bus it struck.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-fire-aftermath.jpg",
+      "title": "Firefighters and a crowd on a smoke-filled street strewn with debris and red fire hoses",
+      "caption": "After the fire, hoses still running.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
     },
     {
       "image": "assets/img/photo-station-wheelchair.jpg",
@@ -579,12 +678,44 @@
       "category": "Reportage"
     },
     {
-      "image": "assets/img/photo-night-ride.jpg",
-      "title": "A motorcycle carrying riders and large sacks, blurred city lights behind",
-      "caption": "Loaded up, riding through the night.",
+      "image": "assets/img/photo-fire-helicopter.jpg",
+      "title": "A helicopter carrying a firefighting bucket across a grey sky",
+      "caption": "Water on its way.",
       "location": "",
-      "year": "2026",
-      "category": "Urban life"
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-rail-rescue.jpg",
+      "title": "Fire service members working where a bus and a locomotive collided at night",
+      "caption": "Rescuers at the wreck.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-burnt-shops.jpg",
+      "title": "Smoke rising from burnt shopfronts as a man picks through the debris",
+      "caption": "What the fire left.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-boat-race.jpg",
+      "title": "A long racing boat full of rowers on a river with brick-kiln chimneys on the far bank",
+      "caption": "Racing boat, chimneys behind.",
+      "location": "",
+      "year": "2021",
+      "category": "Culture"
+    },
+    {
+      "image": "assets/img/dsc04267.jpg",
+      "title": "A man in a black T-shirt raises his hand among a crowd of people dressed in black on a Dhaka street",
+      "caption": "Hands up in the crowd.",
+      "location": "Dhaka",
+      "year": "2025",
+      "category": "Culture"
     },
     {
       "image": "assets/img/photo-procession-headband.jpg",
@@ -609,30 +740,6 @@
       "location": "",
       "year": "2026",
       "category": "Culture"
-    },
-    {
-      "image": "assets/img/photo-rooftops.jpg",
-      "title": "Overhead view of tightly packed rusted and coloured tin rooftops",
-      "caption": "Rooftops packed edge to edge.",
-      "location": "",
-      "year": "2025",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/photo-memorial-from-above.jpg",
-      "title": "Aerial view of the National Martyrs’ Memorial, its red walkways and pools ringed by trees",
-      "caption": "The National Martyrs’ Memorial from above.",
-      "location": "",
-      "year": "2025",
-      "category": "Aerial"
-    },
-    {
-      "image": "assets/img/photo-plastic-sorter.jpg",
-      "title": "A worker in a mask and yellow vest sorting plastic film in a heap of waste",
-      "caption": "Sorting plastic, piece by piece.",
-      "location": "",
-      "year": "",
-      "category": "Reportage"
     },
     {
       "image": "assets/img/boishakh-banner.jpg",
@@ -707,348 +814,12 @@
       "category": "Culture"
     },
     {
-      "image": "assets/img/fashion-white-kurta-blue-motif.jpg",
-      "title": "Fashion portrait: white kurta, blue motif",
-      "caption": "White kurta, blue motif.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-white-kurta-easel.jpg",
-      "title": "Fashion portrait: seated beside the easel",
-      "caption": "Seated beside the easel.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-maroon-print.jpg",
-      "title": "Fashion portrait: maroon block print",
-      "caption": "Maroon block print.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-green-shirt-guitar.jpg",
-      "title": "Fashion portrait: green, with a guitar",
-      "caption": "Green, with a guitar.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-red-sleeves-blue-light.jpg",
-      "title": "Fashion portrait: patterned sleeves under blue light",
-      "caption": "Patterned sleeves under blue light.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-green-shirt-warm-light.jpg",
-      "title": "Fashion portrait: warm light, green shirt",
-      "caption": "Warm light, green shirt.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-blue-white-balcony.jpg",
-      "title": "Fashion portrait: blue and white on the balcony",
-      "caption": "Blue and white on the balcony.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-mustard-bougainvillea.jpg",
-      "title": "Fashion portrait: mustard among the bougainvillea",
-      "caption": "Mustard among the bougainvillea.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-rust-kurta-motion.jpg",
-      "title": "Fashion portrait: rust orange, in motion",
-      "caption": "Rust orange, in motion.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-black-peacock.jpg",
-      "title": "Fashion portrait: peacock embroidery on black",
-      "caption": "Peacock embroidery on black.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-grey-shirt-pink-light.jpg",
-      "title": "Fashion portrait: grey shirt against pink light",
-      "caption": "Grey shirt against pink light.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-yellow-sari-flow.jpg",
-      "title": "Fashion portrait: a yellow sari in flow",
-      "caption": "A yellow sari in flow.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-yellow-sari-book.jpg",
-      "title": "Fashion portrait: a quiet page",
-      "caption": "A quiet page.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-mauve-sari-easel.jpg",
-      "title": "Fashion portrait: mauve sari and a painting",
-      "caption": "Mauve sari and a painting.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-cream-sari.jpg",
-      "title": "Fashion portrait: cream sari, caught mid-turn",
-      "caption": "Cream sari, caught mid-turn.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-brown-shirt.jpg",
-      "title": "Fashion portrait: brown shirt with floral stitching",
-      "caption": "Brown shirt with floral stitching.",
-      "location": "",
-      "year": "",
-      "category": "Fashion"
-    },
-    {
       "image": "assets/img/photo-mehendi-hands.jpg",
       "title": "Close view of henna being applied to an outstretched hand",
       "caption": "Mehendi, drawn by hand.",
       "location": "",
       "year": "",
       "category": "Culture"
-    },
-    {
-      "image": "assets/img/photo-shoe-repairer.jpg",
-      "title": "A man sitting on the ground repairing a shoe at night",
-      "caption": "Still working after dark.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-balloon-seller-night.jpg",
-      "title": "A balloon seller sitting among motorcycles with a large bunch of balloons",
-      "caption": "Balloons above the night traffic.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-fuchka-stall.jpg",
-      "title": "A vendor in a blue hair cover on the phone inside a yellow-lit snack stall",
-      "caption": "The fuchka stall, lit yellow.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/fashion-mah-3.jpg",
-      "title": "Fashion portrait: white and red under the green canopy",
-      "caption": "White and red under the green canopy.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-mah-54.jpg",
-      "title": "Fashion portrait: eyes closed, in evening light",
-      "caption": "Eyes closed, in evening light.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-mah-93.jpg",
-      "title": "Fashion portrait: bangles and a red border",
-      "caption": "Bangles and a red border.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-mah-117.jpg",
-      "title": "Fashion portrait: a white sari beside the water",
-      "caption": "A white sari beside the water.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-du-2.jpg",
-      "title": "Fashion portrait: framed by old brick arches",
-      "caption": "Framed by old brick arches.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-du-24.jpg",
-      "title": "Fashion portrait: a bouquet in the garden",
-      "caption": "A bouquet in the garden.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-du-66.jpg",
-      "title": "Fashion portrait: at the window of a red bus",
-      "caption": "At the window of a red bus.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-eka-22.jpg",
-      "title": "Fashion portrait: blue against the brick wall",
-      "caption": "Blue against the brick wall.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-eka-40.jpg",
-      "title": "Fashion portrait: a quiet glance in blue",
-      "caption": "A quiet glance in blue.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-eka-56.jpg",
-      "title": "Fashion portrait: a face and its reflection",
-      "caption": "A face and its reflection.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-eka-80.jpg",
-      "title": "Fashion portrait: blue sari, giant spool",
-      "caption": "Blue sari, giant spool.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-far-30.jpg",
-      "title": "Fashion portrait: red sari at the blue door",
-      "caption": "Red sari at the blue door.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-far-45.jpg",
-      "title": "Fashion portrait: reaching for orange blooms",
-      "caption": "Reaching for orange blooms.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-far-105.jpg",
-      "title": "Fashion portrait: stripes under the hanging vines",
-      "caption": "Stripes under the hanging vines.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-far-114.jpg",
-      "title": "Fashion portrait: a seat by the painted wall",
-      "caption": "A seat by the painted wall.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-ifz-8.jpg",
-      "title": "Fashion portrait: looking out from a green doorway",
-      "caption": "Looking out from a green doorway.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-ifz-104.jpg",
-      "title": "Fashion portrait: under the white arch",
-      "caption": "Under the white arch.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-ifz-124.jpg",
-      "title": "Fashion portrait: a shared laugh in yellow",
-      "caption": "A shared laugh in yellow.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-ifz-172.jpg",
-      "title": "Fashion portrait: a warm smile",
-      "caption": "A warm smile.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-hap-8.jpg",
-      "title": "Fashion portrait: the sari caught mid-turn",
-      "caption": "The sari caught mid-turn.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-hap-48.jpg",
-      "title": "Fashion portrait: among the banyan roots",
-      "caption": "Among the banyan roots.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-hap-58.jpg",
-      "title": "Fashion portrait: golden light on the ledge",
-      "caption": "Golden light on the ledge.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-hap-112.jpg",
-      "title": "Fashion portrait: one eye, red nails",
-      "caption": "One eye, red nails.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
     },
     {
       "image": "assets/img/photo-boat-race-red.jpg",
@@ -1131,14 +902,6 @@
       "category": "Culture"
     },
     {
-      "image": "assets/img/photo-weaver.jpg",
-      "title": "A craftsman working, framed by the open weave of a cane piece",
-      "caption": "The weaver, seen through the weave.",
-      "location": "",
-      "year": "",
-      "category": "Culture"
-    },
-    {
       "image": "assets/img/photo-dancers.jpg",
       "title": "Black and white view of classical dancers performing",
       "caption": "Dancers on stage.",
@@ -1161,6 +924,38 @@
       "location": "",
       "year": "2021",
       "category": "Culture"
+    },
+    {
+      "image": "assets/img/photo-macaque-and-infant.jpg",
+      "title": "A rhesus macaque sitting with an infant clinging to its chest, dark forest behind",
+      "caption": "A macaque holds its infant close.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-spotted-deer.jpg",
+      "title": "Close view of a spotted deer turning its head",
+      "caption": "A spotted deer, looking back.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-crocodile.jpg",
+      "title": "A crocodile with its mouth open, lying in green water",
+      "caption": "Jaws open at the surface.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-fiddler-crabs.jpg",
+      "title": "Two small red crabs and root tips on a grey mudflat",
+      "caption": "Two red crabs on the mud.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Wildlife"
     },
     {
       "image": "assets/img/photo-ducks-gold.jpg",
@@ -1219,196 +1014,580 @@
       "category": "Wildlife"
     },
     {
-      "image": "assets/img/photo-lane-walker.jpg",
-      "title": "An elderly man in white walking down a sunlit narrow street",
-      "caption": "Morning walk through the old lane.",
-      "location": "",
-      "year": "2026",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-lane-rickshaw.jpg",
-      "title": "A man walking his cycle rickshaw through a narrow alley",
-      "caption": "Squeezing a rickshaw through.",
-      "location": "",
-      "year": "2026",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-park-vendor.jpg",
-      "title": "An elderly vendor with a cap arranging goods on a tray under trees",
-      "caption": "A vendor and his tray.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-pavement-trader.jpg",
-      "title": "A street vendor sitting with small bottles and bamboo poles against a painted wall",
-      "caption": "Trade against a painted wall.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-cargo-tricycle.jpg",
-      "title": "A man pushing a loaded cargo tricycle along a city road",
-      "caption": "A heavy load, pushed by hand.",
-      "location": "",
-      "year": "2026",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-banyan-rest.jpg",
-      "title": "A man resting on a bench among hanging banyan roots",
-      "caption": "A pause under the banyan.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-vegetable-market.jpg",
-      "title": "Sellers and buyers around heaps of vegetables at a street market",
-      "caption": "Vegetables on the pavement.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-train-roof.jpg",
-      "title": "A green and white train carrying passengers on its roof",
-      "caption": "Riding on the roof.",
-      "location": "",
-      "year": "2022",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-fish-seller.jpg",
-      "title": "A white-bearded fish seller sitting behind rows of fish",
-      "caption": "Waiting for buyers.",
-      "location": "",
-      "year": "2021",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-mirror-seller.jpg",
-      "title": "Framed mirrors for sale on a roadside wall, reflecting the street",
-      "caption": "A wall of mirrors.",
-      "location": "",
-      "year": "2021",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-boy-repair.jpg",
-      "title": "A boy soldering at a workbench under a single bulb",
-      "caption": "Small hands at a workbench.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-traffic-above.jpg",
-      "title": "Cars, rickshaws and three-wheelers packed across a road, seen from above",
-      "caption": "Gridlock from above.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-blacksmith.jpg",
-      "title": "A man in a checked headcloth working with metal tools on the ground",
-      "caption": "Tools laid out on the grass.",
-      "location": "",
-      "year": "2025",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-two-children.jpg",
-      "title": "Two young children standing side by side against an evening sky",
-      "caption": "Two friends at sunset.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-fire-helicopter.jpg",
-      "title": "A helicopter carrying a firefighting bucket across a grey sky",
-      "caption": "Water on its way.",
-      "location": "",
-      "year": "",
-      "category": "Reportage"
-    },
-    {
-      "image": "assets/img/photo-rail-rescue.jpg",
-      "title": "Fire service members working where a bus and a locomotive collided at night",
-      "caption": "Rescuers at the wreck.",
-      "location": "",
-      "year": "",
-      "category": "Reportage"
-    },
-    {
-      "image": "assets/img/photo-burnt-shops.jpg",
-      "title": "Smoke rising from burnt shopfronts as a man picks through the debris",
-      "caption": "What the fire left.",
-      "location": "",
-      "year": "",
-      "category": "Reportage"
-    },
-    {
-      "image": "assets/img/photo-buffalo-herd.jpg",
-      "title": "An aerial view of a herd crossing fields beside yellow mustard",
-      "caption": "A buffalo herd between mustard fields.",
+      "image": "assets/img/photo-aerial-mustard-fields.jpg",
+      "title": "Aerial view of yellow mustard and green crop fields around an oval pond, a dirt track winding through",
+      "caption": "A patchwork of mustard fields around a pond.",
       "location": "",
       "year": "",
       "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-hilsa-toss.jpg",
-      "title": "A man tossing a large fish from a boat in a spray of water",
-      "caption": "Unloading the catch.",
+      "image": "assets/img/photo-aerial-cattle-herd.jpg",
+      "title": "Aerial view of a large herd of cattle and a flock of smaller animals crossing green and ploughed fields beside mustard",
+      "caption": "A herd crossing the fields.",
       "location": "",
       "year": "",
-      "category": "Urban life"
+      "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-auto-stand.jpg",
-      "title": "A row of green three-wheelers parked along a roadside",
-      "caption": "Waiting at the stand.",
+      "image": "assets/img/photo-aerial-boat-river-bend.jpg",
+      "title": "Aerial view of a single wooden boat tied to a sandbag embankment on a green river bend",
+      "caption": "One boat at the river bend.",
       "location": "",
       "year": "",
-      "category": "Urban life"
+      "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-city-sunset.jpg",
-      "title": "A low sun over a dense skyline of rooftops and trees",
-      "caption": "The town at sundown.",
+      "image": "assets/img/photo-aerial-paddy-lone-tree.jpg",
+      "title": "Aerial view of deep green paddy fields divided by winding bunds, a single tree standing among them",
+      "caption": "A single tree among the paddy fields.",
       "location": "",
       "year": "",
-      "category": "Urban life"
+      "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-rain-carts.jpg",
-      "title": "Two loaded carts on a rain-swept road seen from above",
-      "caption": "Colour in the downpour.",
+      "image": "assets/img/img_4020.jpg",
+      "title": "Aerial view of a tin-roofed house submerged to the eaves in floodwater, a wooden boat moored alongside",
+      "caption": "Floodwater up to the eaves. The boat tied alongside is the way in and the way out.",
       "location": "",
       "year": "",
-      "category": "Urban life"
+      "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-mist-vendor.jpg",
-      "title": "A vendor carrying a tray on their head along a misty path",
-      "caption": "First round of the morning.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
+      "image": "assets/img/al-amin-tusher_01303043314_01.jpg",
+      "title": "Aerial view of sunlight scattering across a river channel, a single boat pulled up on the sandbar",
+      "caption": "One boat on the sandbar, where the water has dropped back.",
+      "location": "Jamuna",
+      "year": "2025",
+      "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-horse-rider.jpg",
-      "title": "A shirtless boy riding a brown horse on a road",
-      "caption": "Riding bareback through town.",
+      "image": "assets/img/dji_fly_20251126_154338_0057_1764150443835_photo.jpg",
+      "title": "Aerial view of a lake threading between densely built blocks of Dhaka, high-rises on the horizon",
+      "caption": "Water still cuts a line through the density, from the air.",
+      "location": "Dhaka",
+      "year": "2025",
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/dji_20251110120523_0104_d_1.jpg",
+      "title": "Overhead view of three wooden boats moored against a silted, eroding riverbank beside a concrete-block revetment",
+      "caption": "Concrete blocks hold one stretch of bank. The silt beside them is going.",
+      "location": "",
+      "year": "2025",
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/photo-rooftops.jpg",
+      "title": "Overhead view of tightly packed rusted and coloured tin rooftops",
+      "caption": "Rooftops packed edge to edge.",
+      "location": "",
+      "year": "2025",
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/photo-memorial-from-above.jpg",
+      "title": "Aerial view of the National Martyrs’ Memorial, its red walkways and pools ringed by trees",
+      "caption": "The National Martyrs’ Memorial from above.",
+      "location": "",
+      "year": "2025",
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/photo-mustard-curve.jpg",
+      "title": "An aerial view of a yellow mustard field meeting bare ploughed earth along a curved bank",
+      "caption": "A curve of mustard in bloom.",
       "location": "",
       "year": "",
-      "category": "Urban life"
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/photo-pond-patchwork.jpg",
+      "title": "An aerial view of a round pond surrounded by green, yellow and fallow plots",
+      "caption": "A pond in a patchwork of fields.",
+      "location": "",
+      "year": "",
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/fashion-white-kurta-blue-motif.jpg",
+      "title": "Fashion portrait: white kurta, blue motif",
+      "caption": "White kurta, blue motif.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-maroon-print.jpg",
+      "title": "Fashion portrait: maroon block print",
+      "caption": "Maroon block print.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-red-sleeves-blue-light.jpg",
+      "title": "Fashion portrait: patterned sleeves under blue light",
+      "caption": "Patterned sleeves under blue light.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-green-shirt-warm-light.jpg",
+      "title": "Fashion portrait: warm light, green shirt",
+      "caption": "Warm light, green shirt.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-blue-white-balcony.jpg",
+      "title": "Fashion portrait: blue and white on the balcony",
+      "caption": "Blue and white on the balcony.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mustard-bougainvillea.jpg",
+      "title": "Fashion portrait: mustard among the bougainvillea",
+      "caption": "Mustard among the bougainvillea.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-rust-kurta-motion.jpg",
+      "title": "Fashion portrait: rust orange, in motion",
+      "caption": "Rust orange, in motion.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-black-peacock.jpg",
+      "title": "Fashion portrait: peacock embroidery on black",
+      "caption": "Peacock embroidery on black.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-grey-shirt-pink-light.jpg",
+      "title": "Fashion portrait: grey shirt against pink light",
+      "caption": "Grey shirt against pink light.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yellow-sari-book.jpg",
+      "title": "Fashion portrait: a quiet page",
+      "caption": "A quiet page.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mauve-sari-easel.jpg",
+      "title": "Fashion portrait: mauve sari and a painting",
+      "caption": "Mauve sari and a painting.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-cream-sari.jpg",
+      "title": "Fashion portrait: cream sari, caught mid-turn",
+      "caption": "Cream sari, caught mid-turn.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-brown-shirt.jpg",
+      "title": "Fashion portrait: brown shirt with floral stitching",
+      "caption": "Brown shirt with floral stitching.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-sou-72.jpg",
+      "title": "Fashion portrait: a bright look, peacock embroidery",
+      "caption": "A bright look, peacock embroidery.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-sou-140.jpg",
+      "title": "Fashion portrait: mauve sari beside the easel",
+      "caption": "Mauve sari beside the easel.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-sou-164.jpg",
+      "title": "Fashion portrait: white sari in warm night light",
+      "caption": "White sari in warm night light.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-sou-16.jpg",
+      "title": "Fashion portrait: a glance upward, blue dots",
+      "caption": "A glance upward, blue dots.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-sou-24.jpg",
+      "title": "Fashion portrait: reaching into the greenery",
+      "caption": "Reaching into the greenery.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-sou-116.jpg",
+      "title": "Fashion portrait: yellow sari, a quiet moment",
+      "caption": "Yellow sari, a quiet moment.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-sou-152.jpg",
+      "title": "Fashion portrait: close by the embroidered flowers",
+      "caption": "Close by the embroidered flowers.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-white-kurta-easel.jpg",
+      "title": "Fashion portrait: seated beside the easel",
+      "caption": "Seated beside the easel.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-green-shirt-guitar.jpg",
+      "title": "Fashion portrait: green, with a guitar",
+      "caption": "Green, with a guitar.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-ifz-172.jpg",
+      "title": "Fashion portrait: a warm smile",
+      "caption": "A warm smile.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-1.jpg",
+      "title": "Fashion portrait: yellow on the striped steps",
+      "caption": "Yellow on the striped steps.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-8.jpg",
+      "title": "Fashion portrait: a smile over the balcony",
+      "caption": "A smile over the balcony.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-17.jpg",
+      "title": "Fashion portrait: a turn in the painted doorway",
+      "caption": "A turn in the painted doorway.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-21.jpg",
+      "title": "Fashion portrait: laughing under the branches",
+      "caption": "Laughing under the branches.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-30.jpg",
+      "title": "Fashion portrait: beside the orange door",
+      "caption": "Beside the orange door.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-37.jpg",
+      "title": "Fashion portrait: among the red blooms",
+      "caption": "Among the red blooms.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-55.jpg",
+      "title": "Fashion portrait: walking the brick path",
+      "caption": "Walking the brick path.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-14.jpg",
+      "title": "Fashion portrait: at the green door",
+      "caption": "At the green door.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-43.jpg",
+      "title": "Fashion portrait: seated by the old arches",
+      "caption": "Seated by the old arches.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-yel-51.jpg",
+      "title": "Fashion portrait: a look back from the pillar",
+      "caption": "A look back from the pillar.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-14.jpg",
+      "title": "Fashion portrait: beside the lake and the white bridge",
+      "caption": "Beside the lake and the white bridge.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-21.jpg",
+      "title": "Fashion portrait: silver rings and closed eyes",
+      "caption": "Silver rings and closed eyes.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-26.jpg",
+      "title": "Fashion portrait: framed by an old trunk",
+      "caption": "Framed by an old trunk.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-38.jpg",
+      "title": "Fashion portrait: pink against the deep green",
+      "caption": "Pink against the deep green.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-106.jpg",
+      "title": "Fashion portrait: chin resting on a flowered wrist",
+      "caption": "Chin resting on a flowered wrist.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-29.jpg",
+      "title": "Fashion portrait: a smile against the dark green",
+      "caption": "A smile against the dark green.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-36.jpg",
+      "title": "Fashion portrait: henna and a warm smile",
+      "caption": "Henna and a warm smile.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-49.jpg",
+      "title": "Fashion portrait: under a canopy of leaves",
+      "caption": "Under a canopy of leaves.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-63.jpg",
+      "title": "Fashion portrait: a flower in the hair",
+      "caption": "A flower in the hair.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-75.jpg",
+      "title": "Fashion portrait: jasmine on the wrist",
+      "caption": "Jasmine on the wrist.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-77.jpg",
+      "title": "Fashion portrait: over the shoulder",
+      "caption": "Over the shoulder.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-96.jpg",
+      "title": "Fashion portrait: laughing in the green",
+      "caption": "Laughing in the green.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-100.jpg",
+      "title": "Fashion portrait: on the brick seat",
+      "caption": "On the brick seat.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-104.jpg",
+      "title": "Fashion portrait: a close look into the camera",
+      "caption": "A close look into the camera.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-jd-105.jpg",
+      "title": "Fashion portrait: a pause beneath the old tree",
+      "caption": "A pause beneath the old tree.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-2.jpg",
+      "title": "Fashion portrait: a reflection in the still pool",
+      "caption": "A reflection in the still pool.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-8.jpg",
+      "title": "Fashion portrait: by the water with tuberoses",
+      "caption": "By the water with tuberoses.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-15.jpg",
+      "title": "Fashion portrait: through a wooden opening",
+      "caption": "Through a wooden opening.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-22.jpg",
+      "title": "Fashion portrait: along the curved brick wall",
+      "caption": "Along the curved brick wall.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-27.jpg",
+      "title": "Fashion portrait: the scent of tuberoses",
+      "caption": "The scent of tuberoses.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-29.jpg",
+      "title": "Fashion portrait: between the engraved pillars",
+      "caption": "Between the engraved pillars.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-32.jpg",
+      "title": "Fashion portrait: under the old tree",
+      "caption": "Under the old tree.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-je-38.jpg",
+      "title": "Fashion portrait: at the corner of the lattice",
+      "caption": "At the corner of the lattice.",
+      "location": "",
+      "year": "",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mah-3.jpg",
+      "title": "Fashion portrait: white and red under the green canopy",
+      "caption": "White and red under the green canopy.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mah-54.jpg",
+      "title": "Fashion portrait: eyes closed, in evening light",
+      "caption": "Eyes closed, in evening light.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mah-93.jpg",
+      "title": "Fashion portrait: bangles and a red border",
+      "caption": "Bangles and a red border.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mah-117.jpg",
+      "title": "Fashion portrait: a white sari beside the water",
+      "caption": "A white sari beside the water.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
     },
     {
       "image": "assets/img/fashion-mah-6.jpg",
@@ -1438,6 +1617,30 @@
       "image": "assets/img/fashion-mah-84.jpg",
       "title": "Fashion portrait: under the trailing branches",
       "caption": "Under the trailing branches.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-du-2.jpg",
+      "title": "Fashion portrait: framed by old brick arches",
+      "caption": "Framed by old brick arches.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-du-24.jpg",
+      "title": "Fashion portrait: a bouquet in the garden",
+      "caption": "A bouquet in the garden.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-du-66.jpg",
+      "title": "Fashion portrait: at the window of a red bus",
+      "caption": "At the window of a red bus.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
@@ -1475,17 +1678,41 @@
       "category": "Fashion"
     },
     {
-      "image": "assets/img/fashion-eka-6.jpg",
-      "title": "Fashion portrait: a quiet moment with a bangle",
-      "caption": "A quiet moment with a bangle.",
+      "image": "assets/img/fashion-eka-22.jpg",
+      "title": "Fashion portrait: blue against the brick wall",
+      "caption": "Blue against the brick wall.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
     },
     {
-      "image": "assets/img/fashion-eka-10.jpg",
-      "title": "Fashion portrait: under the garden arch",
-      "caption": "Under the garden arch.",
+      "image": "assets/img/fashion-eka-40.jpg",
+      "title": "Fashion portrait: a quiet glance in blue",
+      "caption": "A quiet glance in blue.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-eka-56.jpg",
+      "title": "Fashion portrait: a face and its reflection",
+      "caption": "A face and its reflection.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-eka-80.jpg",
+      "title": "Fashion portrait: blue sari, giant spool",
+      "caption": "Blue sari, giant spool.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-eka-6.jpg",
+      "title": "Fashion portrait: a quiet moment with a bangle",
+      "caption": "A quiet moment with a bangle.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
@@ -1502,6 +1729,38 @@
       "image": "assets/img/fashion-eka-32.jpg",
       "title": "Fashion portrait: beneath the pale leaves",
       "caption": "Beneath the pale leaves.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-30.jpg",
+      "title": "Fashion portrait: red sari at the blue door",
+      "caption": "Red sari at the blue door.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-45.jpg",
+      "title": "Fashion portrait: reaching for orange blooms",
+      "caption": "Reaching for orange blooms.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-105.jpg",
+      "title": "Fashion portrait: stripes under the hanging vines",
+      "caption": "Stripes under the hanging vines.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-114.jpg",
+      "title": "Fashion portrait: a seat by the painted wall",
+      "caption": "A seat by the painted wall.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
@@ -1531,17 +1790,33 @@
       "category": "Fashion"
     },
     {
-      "image": "assets/img/fashion-far-72.jpg",
-      "title": "Fashion portrait: a look back from the garden fence",
-      "caption": "A look back from the garden fence.",
+      "image": "assets/img/fashion-hap-8.jpg",
+      "title": "Fashion portrait: the sari caught mid-turn",
+      "caption": "The sari caught mid-turn.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
     },
     {
-      "image": "assets/img/fashion-hap-2.jpg",
-      "title": "Fashion portrait: light through hanging leaves",
-      "caption": "Light through hanging leaves.",
+      "image": "assets/img/fashion-hap-48.jpg",
+      "title": "Fashion portrait: among the banyan roots",
+      "caption": "Among the banyan roots.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-hap-58.jpg",
+      "title": "Fashion portrait: golden light on the ledge",
+      "caption": "Golden light on the ledge.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-hap-112.jpg",
+      "title": "Fashion portrait: one eye, red nails",
+      "caption": "One eye, red nails.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
@@ -1563,9 +1838,25 @@
       "category": "Fashion"
     },
     {
-      "image": "assets/img/fashion-hap-52.jpg",
-      "title": "Fashion portrait: on the sloping wall",
-      "caption": "On the sloping wall.",
+      "image": "assets/img/fashion-ifz-8.jpg",
+      "title": "Fashion portrait: looking out from a green doorway",
+      "caption": "Looking out from a green doorway.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-ifz-104.jpg",
+      "title": "Fashion portrait: under the white arch",
+      "caption": "Under the white arch.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-ifz-124.jpg",
+      "title": "Fashion portrait: a shared laugh in yellow",
+      "caption": "A shared laugh in yellow.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
