@@ -486,7 +486,7 @@ a.index-row:hover .index-go, a.index-row:focus-visible .index-go { opacity: 1; t
 /* ========================================================================
    11. Photography
    ======================================================================== */
-/* Two different jobs, two different layouts. The gallery page uses CSS columns,
+/* Two different jobs, two different layouts. The gallery page uses level rows,
    so every photograph there keeps the shape it was taken in. The homepage strip
    is a contact sheet: one row of five equal squares, which only reads as a row
    if every tile is the same size, so those are cropped to fit. */
@@ -495,13 +495,25 @@ a.index-row:hover .index-go, a.index-row:focus-visible .index-go { opacity: 1; t
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(0.4rem, 0.9vw, 0.8rem);
 }
-.masonry { columns: 3 260px; column-gap: clamp(0.85rem, 1.6vw, 1.25rem); }
+.masonry {
+  --row: 260px;
+  display: flex; flex-wrap: wrap; gap: clamp(0.5rem, 1.2vw, 1rem);
+}
+/* Width and growth both follow the picture's shape, which keeps every frame in
+   a row the same height without cropping it. */
+.masonry .frame {
+  flex: var(--ratio, 1.5) 1 calc(var(--ratio, 1.5) * var(--row));
+  aspect-ratio: var(--ratio, 1.5); min-width: 0; margin: 0;
+}
+.masonry .frame img { height: 100%; object-fit: cover; }
+/* Stops the last row from stretching its few frames across the page. */
+.masonry::after { content: ''; flex: 100 1 0; }
 .masonry.masonry--even {
-  columns: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(0.5rem, 1.6vw, 1.25rem);
 }
-.masonry--even .frame { margin: 0; aspect-ratio: 4 / 3; }
-.masonry--even .frame img { height: 100%; object-fit: cover; }
+.masonry.masonry--even .frame { aspect-ratio: 4 / 3; }
+.masonry.masonry--even::after { display: none; }
 
 .frame {
   position: relative; display: block; width: 100%; padding: 0; border: 0;
@@ -542,7 +554,7 @@ a.frame { color: inherit; text-decoration: none; }
    the ten picks in even rows. */
 @media (max-width: 640px) {
   .photo-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .masonry { columns: 2 130px; }
+  .masonry { --row: 150px; }
 }
 
 .filter-bar {
@@ -828,7 +840,7 @@ a.video-card:hover h3, a.video-card:focus-visible h3 { color: var(--signal-deep)
   .progress, .to-top, .filter-bar, .lightbox, .foot-admin, .section-link { display: none !important; }
   body { font-size: 10.5pt; background: #ffffff; }
   .section { padding-block: 1.25rem; break-inside: avoid; }
-  .masonry { columns: 2; }
+  .masonry { --row: 200px; }
   /* On paper the caption sits under the picture, so the square crop is dropped
      and the photograph prints whole. */
   .photo-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }

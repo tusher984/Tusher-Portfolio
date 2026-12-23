@@ -11,12 +11,36 @@
   ],
   "items": [
     {
+      "image": "assets/img/street-boat-from-above.jpg",
+      "title": "Overhead view of a small wooden boat with household things aboard on brown water",
+      "caption": "One boat, seen from above.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-river-splash.jpg",
+      "title": "A boy leaping out of the water in a burst of spray",
+      "caption": "Cooling off in the river.",
+      "location": "",
+      "year": "2020",
+      "category": "Environment"
+    },
+    {
       "image": "assets/img/photo-drain-cleaner.jpg",
       "title": "A man standing chest-deep in a drain, pulling out black sludge and plastic waste",
       "caption": "Clearing a drain by hand.",
       "location": "",
       "year": "2026",
       "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-date-palm.jpg",
+      "title": "A man high on a date palm trunk with a clay pot hanging below him",
+      "caption": "Climbing for date sap.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
     },
     {
       "image": "assets/img/dsc00258.jpg",
@@ -27,11 +51,299 @@
       "category": "Urban life"
     },
     {
+      "image": "assets/img/street-paddy-planting.jpg",
+      "title": "A farmer bending to plant rice seedlings in a flooded paddy field",
+      "caption": "Planting rice in the flooded field.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-woman-blue-gate.jpg",
+      "title": "An elderly woman leaning forward and looking up beside a blue metal gate",
+      "caption": "Looking up, against blue.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-fog-cyclist.jpg",
+      "title": "A cyclist wrapped in a shawl on a misty road lined with palms",
+      "caption": "Cycling through winter fog.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-welder.jpg",
+      "title": "A welder behind a hand shield, sparks flying in a dark workshop",
+      "caption": "Sparks in the dark.",
+      "location": "",
+      "year": "2021",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-sky-lantern.jpg",
+      "title": "Hands holding a flame under a red paper sky lantern in the dark",
+      "caption": "Lighting a sky lantern.",
+      "location": "",
+      "year": "",
+      "category": "Culture"
+    },
+    {
       "image": "assets/img/street-boat-race.jpg",
       "title": "A long racing boat full of rowers on a river with brick-kiln chimneys on the far bank",
       "caption": "Racing boat, chimneys behind.",
       "location": "",
       "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-vessels-orange-river.jpg",
+      "title": "Cargo vessels moored in clusters on a river in orange haze, transmission towers behind",
+      "caption": "Vessels at anchor under an orange sky.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/found_17666552_14831059.jpg",
+      "title": "A Bangladesh flag on a bamboo pole in front of a brick-kiln chimney trailing smoke across a grey sky",
+      "caption": "The flag and the kiln, sharing the same sky.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/found_434612229_5121757.jpg",
+      "title": "A wooden plank gangway leaning against the freshly painted blue and yellow hull of a river launch",
+      "caption": "A plank and a repainted hull — the way aboard.",
+      "location": "Buriganga",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/ca11c107-ab37-4a41-a453-47734d0172db01.jpg",
+      "title": "Two wooden country boats moored on still water at sunrise, the sky mirrored around them",
+      "caption": "Still water doubling the sky.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/found_21147936_1336632-1-.jpg",
+      "title": "Two wooden boats in a narrow channel almost closed over by water hyacinth and overhanging trees",
+      "caption": "A channel water hyacinth has nearly closed.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/street-chimneys.jpg",
+      "title": "A skyline of industrial chimneys releasing dark smoke into an orange sky",
+      "caption": "Chimneys, smoke and birds.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-tree-in-flood.jpg",
+      "title": "A lone tree standing in wide brown floodwater under a cloudy sky",
+      "caption": "A tree standing in brown water.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-driftwood-shore.jpg",
+      "title": "A weathered trunk rising from the surf, stumps in the water and dark rain clouds",
+      "caption": "A dead trunk against a storm sky.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-grassland.jpg",
+      "title": "Grassland with patches of white-flowering grass, palms and dense forest behind",
+      "caption": "White grass in the green.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-bottle-on-forest-floor.jpg",
+      "title": "A crushed green plastic bottle lying among dead leaves",
+      "caption": "A plastic bottle on the forest floor.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-sandal-in-forest.jpg",
+      "title": "A pink rubber sandal among wet leaves and sticks",
+      "caption": "A sandal left behind.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-sail-in-fog.jpg",
+      "title": "A small boat with a red and black sail on still water in blue haze",
+      "caption": "A patched sail in the haze.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-bottle-yard.jpg",
+      "title": "A large spread of used plastic bottles in an open recycling yard",
+      "caption": "A yard filled with bottles.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-waste-by-water.jpg",
+      "title": "A mound of rubbish beside water hyacinth, a floating clearing machine behind",
+      "caption": "Waste piled up to the water.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-mangrove-thicket.jpg",
+      "title": "Tangled mangrove trunks and vines seen through glossy green leaves",
+      "caption": "Twisted stems inside the mangrove.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-brickfield.jpg",
+      "title": "A lone worker among long rows of bricks at a brickfield",
+      "caption": "Rows of drying bricks.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-smokestacks.jpg",
+      "title": "Black and white view of a cargo boat before a line of smoking chimneys",
+      "caption": "Chimneys across the river.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-mud-boys.jpg",
+      "title": "Two children covered in mud standing on wet flats",
+      "caption": "Waist deep in silt.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-river-jump.jpg",
+      "title": "A boy jumping from a riverbank",
+      "caption": "Mid-air over the water.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-paddy-walk.jpg",
+      "title": "Three farm workers walking along a bund beside flooded fields at sunset",
+      "caption": "Back from the paddy.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-boatman-gold.jpg",
+      "title": "A man crouched on the prow of a boat against glittering water",
+      "caption": "The boatman at dusk.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-palm-reflection.jpg",
+      "title": "A date palm and the sun reflected in still water under an orange sky",
+      "caption": "A palm, doubled.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-blue-channel.jpg",
+      "title": "A long boat on a blue channel between pale sandbanks",
+      "caption": "A boat in the narrow channel.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-green-boat.jpg",
+      "title": "A small boat carrying a leafy plant on flat green water",
+      "caption": "Green on green.",
+      "location": "",
+      "year": "2025",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-tree-tunnel.jpg",
+      "title": "A straight road running through an arch of tall trees",
+      "caption": "Under the canopy road.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-landing-boats.jpg",
+      "title": "Many boats moored at a muddy landing beside a stone embankment",
+      "caption": "Boats drawn up at the landing.",
+      "location": "",
+      "year": "2025",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-water-lily.jpg",
+      "title": "A white water lily among dark leaves",
+      "caption": "One white lily.",
+      "location": "",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-amber-river.jpg",
+      "title": "Silhouettes of small fishing boats on a wide river under an orange sky",
+      "caption": "Boats in the evening haze.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-plough-pair.jpg",
+      "title": "A smiling farmer behind two yoked cattle, framed by maize leaves",
+      "caption": "Ploughing the wet field.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-plough-mud.jpg",
+      "title": "A farmer driving a pair of cattle through a flooded field",
+      "caption": "Turning the mud.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-lift-net.jpg",
+      "title": "A fisher standing in the river raising a tall triangular net",
+      "caption": "Lifting the net.",
+      "location": "",
+      "year": "",
       "category": "Environment"
     },
     {
@@ -59,14 +371,6 @@
       "category": "Reportage"
     },
     {
-      "image": "assets/img/street-boat-from-above.jpg",
-      "title": "Overhead view of a small wooden boat with household things aboard on brown water",
-      "caption": "One boat, seen from above.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/street-lessons-outside.jpg",
       "title": "A woman seated on a mat guiding two children as they write, a corrugated tin wall behind",
       "caption": "Lessons on a mat by the tin wall.",
@@ -81,14 +385,6 @@
       "location": "",
       "year": "",
       "category": "Urban life"
-    },
-    {
-      "image": "assets/img/street-vessels-orange-river.jpg",
-      "title": "Cargo vessels moored in clusters on a river in orange haze, transmission towers behind",
-      "caption": "Vessels at anchor under an orange sky.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
     },
     {
       "image": "assets/img/photo-aerial-cattle-herd.jpg",
@@ -115,14 +411,6 @@
       "category": "Aerial"
     },
     {
-      "image": "assets/img/found_17666552_14831059.jpg",
-      "title": "A Bangladesh flag on a bamboo pole in front of a brick-kiln chimney trailing smoke across a grey sky",
-      "caption": "The flag and the kiln, sharing the same sky.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/img_4020.jpg",
       "title": "Aerial view of a tin-roofed house submerged to the eaves in floodwater, a wooden boat moored alongside",
       "caption": "Floodwater up to the eaves. The boat tied alongside is the way in and the way out.",
@@ -137,22 +425,6 @@
       "location": "Jamuna",
       "year": "2025",
       "category": "Aerial"
-    },
-    {
-      "image": "assets/img/found_434612229_5121757.jpg",
-      "title": "A wooden plank gangway leaning against the freshly painted blue and yellow hull of a river launch",
-      "caption": "A plank and a repainted hull — the way aboard.",
-      "location": "Buriganga",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/ca11c107-ab37-4a41-a453-47734d0172db01.jpg",
-      "title": "Two wooden country boats moored on still water at sunrise, the sky mirrored around them",
-      "caption": "Still water doubling the sky.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
     },
     {
       "image": "assets/img/dji_fly_20251126_154338_0057_1764150443835_photo.jpg",
@@ -179,14 +451,6 @@
       "category": "Aerial"
     },
     {
-      "image": "assets/img/found_21147936_1336632-1-.jpg",
-      "title": "Two wooden boats in a narrow channel almost closed over by water hyacinth and overhanging trees",
-      "caption": "A channel water hyacinth has nearly closed.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/al-amin-tusher_01303043314_02.jpg",
       "title": "A cyclist silhouetted on an embankment against a deep blue sky, eucalyptus trees on either side",
       "caption": "Last light on the embankment road.",
@@ -203,28 +467,12 @@
       "category": "Urban life"
     },
     {
-      "image": "assets/img/street-chimneys.jpg",
-      "title": "A skyline of industrial chimneys releasing dark smoke into an orange sky",
-      "caption": "Chimneys, smoke and birds.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/street-boats-waterfront.jpg",
       "title": "Wooden rowing boats moored together on a river facing a dense city waterfront",
       "caption": "Rowing boats crowd the near bank.",
       "location": "",
       "year": "2021",
       "category": "Urban life"
-    },
-    {
-      "image": "assets/img/street-paddy-planting.jpg",
-      "title": "A farmer bending to plant rice seedlings in a flooded paddy field",
-      "caption": "Planting rice in the flooded field.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
     },
     {
       "image": "assets/img/street-harvest.jpg",
@@ -235,27 +483,11 @@
       "category": "Reportage"
     },
     {
-      "image": "assets/img/street-date-palm.jpg",
-      "title": "A man high on a date palm trunk with a clay pot hanging below him",
-      "caption": "Climbing for date sap.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/street-brick-porter.jpg",
       "title": "A porter balancing a basket of bricks on his head in front of a yellow ship hull",
       "caption": "Bricks, carried on the head.",
       "location": "",
       "year": "",
-      "category": "Reportage"
-    },
-    {
-      "image": "assets/img/street-welder.jpg",
-      "title": "A welder behind a hand shield, sparks flying in a dark workshop",
-      "caption": "Sparks in the dark.",
-      "location": "",
-      "year": "2021",
       "category": "Reportage"
     },
     {
@@ -331,46 +563,6 @@
       "category": "Wildlife"
     },
     {
-      "image": "assets/img/photo-tree-in-flood.jpg",
-      "title": "A lone tree standing in wide brown floodwater under a cloudy sky",
-      "caption": "A tree standing in brown water.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-driftwood-shore.jpg",
-      "title": "A weathered trunk rising from the surf, stumps in the water and dark rain clouds",
-      "caption": "A dead trunk against a storm sky.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-grassland.jpg",
-      "title": "Grassland with patches of white-flowering grass, palms and dense forest behind",
-      "caption": "White grass in the green.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-bottle-on-forest-floor.jpg",
-      "title": "A crushed green plastic bottle lying among dead leaves",
-      "caption": "A plastic bottle on the forest floor.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-sandal-in-forest.jpg",
-      "title": "A pink rubber sandal among wet leaves and sticks",
-      "caption": "A sandal left behind.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/photo-platform-and-train.jpg",
       "title": "An older man seen from behind, facing a green Bangladesh Railway coach",
       "caption": "Watching the train from the platform.",
@@ -435,36 +627,12 @@
       "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-sail-in-fog.jpg",
-      "title": "A small boat with a red and black sail on still water in blue haze",
-      "caption": "A patched sail in the haze.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/photo-plastic-sorter.jpg",
       "title": "A worker in a mask and yellow vest sorting plastic film in a heap of waste",
       "caption": "Sorting plastic, piece by piece.",
       "location": "",
       "year": "",
       "category": "Reportage"
-    },
-    {
-      "image": "assets/img/photo-bottle-yard.jpg",
-      "title": "A large spread of used plastic bottles in an open recycling yard",
-      "caption": "A yard filled with bottles.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-waste-by-water.jpg",
-      "title": "A mound of rubbish beside water hyacinth, a floating clearing machine behind",
-      "caption": "Waste piled up to the water.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
     },
     {
       "image": "assets/img/boishakh-banner.jpg",
@@ -697,22 +865,6 @@
       "location": "",
       "year": "",
       "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-woman-blue-gate.jpg",
-      "title": "An elderly woman leaning forward and looking up beside a blue metal gate",
-      "caption": "Looking up, against blue.",
-      "location": "",
-      "year": "",
-      "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-mangrove-thicket.jpg",
-      "title": "Tangled mangrove trunks and vines seen through glossy green leaves",
-      "caption": "Twisted stems inside the mangrove.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Environment"
     },
     {
       "image": "assets/img/fashion-mah-3.jpg",
@@ -987,14 +1139,6 @@
       "category": "Culture"
     },
     {
-      "image": "assets/img/photo-sky-lantern.jpg",
-      "title": "Hands holding a flame under a red paper sky lantern in the dark",
-      "caption": "Lighting a sky lantern.",
-      "location": "",
-      "year": "",
-      "category": "Culture"
-    },
-    {
       "image": "assets/img/photo-dancers.jpg",
       "title": "Black and white view of classical dancers performing",
       "caption": "Dancers on stage.",
@@ -1211,126 +1355,6 @@
       "category": "Reportage"
     },
     {
-      "image": "assets/img/photo-brickfield.jpg",
-      "title": "A lone worker among long rows of bricks at a brickfield",
-      "caption": "Rows of drying bricks.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-smokestacks.jpg",
-      "title": "Black and white view of a cargo boat before a line of smoking chimneys",
-      "caption": "Chimneys across the river.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-mud-boys.jpg",
-      "title": "Two children covered in mud standing on wet flats",
-      "caption": "Waist deep in silt.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-river-splash.jpg",
-      "title": "A boy leaping out of the water in a burst of spray",
-      "caption": "Cooling off in the river.",
-      "location": "",
-      "year": "2020",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-river-jump.jpg",
-      "title": "A boy jumping from a riverbank",
-      "caption": "Mid-air over the water.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-paddy-walk.jpg",
-      "title": "Three farm workers walking along a bund beside flooded fields at sunset",
-      "caption": "Back from the paddy.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-fog-cyclist.jpg",
-      "title": "A cyclist wrapped in a shawl on a misty road lined with palms",
-      "caption": "Cycling through winter fog.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-boatman-gold.jpg",
-      "title": "A man crouched on the prow of a boat against glittering water",
-      "caption": "The boatman at dusk.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-palm-reflection.jpg",
-      "title": "A date palm and the sun reflected in still water under an orange sky",
-      "caption": "A palm, doubled.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-blue-channel.jpg",
-      "title": "A long boat on a blue channel between pale sandbanks",
-      "caption": "A boat in the narrow channel.",
-      "location": "",
-      "year": "2021",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-green-boat.jpg",
-      "title": "A small boat carrying a leafy plant on flat green water",
-      "caption": "Green on green.",
-      "location": "",
-      "year": "2025",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-tree-tunnel.jpg",
-      "title": "A straight road running through an arch of tall trees",
-      "caption": "Under the canopy road.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-landing-boats.jpg",
-      "title": "Many boats moored at a muddy landing beside a stone embankment",
-      "caption": "Boats drawn up at the landing.",
-      "location": "",
-      "year": "2025",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-water-lily.jpg",
-      "title": "A white water lily among dark leaves",
-      "caption": "One white lily.",
-      "location": "",
-      "year": "2026",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-amber-river.jpg",
-      "title": "Silhouettes of small fishing boats on a wide river under an orange sky",
-      "caption": "Boats in the evening haze.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/photo-buffalo-herd.jpg",
       "title": "An aerial view of a herd crossing fields beside yellow mustard",
       "caption": "A buffalo herd between mustard fields.",
@@ -1339,36 +1363,12 @@
       "category": "Aerial"
     },
     {
-      "image": "assets/img/photo-plough-pair.jpg",
-      "title": "A smiling farmer behind two yoked cattle, framed by maize leaves",
-      "caption": "Ploughing the wet field.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
-      "image": "assets/img/photo-plough-mud.jpg",
-      "title": "A farmer driving a pair of cattle through a flooded field",
-      "caption": "Turning the mud.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
-    },
-    {
       "image": "assets/img/photo-hilsa-toss.jpg",
       "title": "A man tossing a large fish from a boat in a spray of water",
       "caption": "Unloading the catch.",
       "location": "",
       "year": "",
       "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-memorial-above.jpg",
-      "title": "An aerial view of a red brick memorial complex surrounded by trees and water",
-      "caption": "Red brick among the water.",
-      "location": "",
-      "year": "",
-      "category": "Aerial"
     },
     {
       "image": "assets/img/photo-auto-stand.jpg",
@@ -1385,14 +1385,6 @@
       "location": "",
       "year": "",
       "category": "Urban life"
-    },
-    {
-      "image": "assets/img/photo-lift-net.jpg",
-      "title": "A fisher standing in the river raising a tall triangular net",
-      "caption": "Lifting the net.",
-      "location": "",
-      "year": "",
-      "category": "Environment"
     },
     {
       "image": "assets/img/photo-rain-carts.jpg",
@@ -1417,6 +1409,190 @@
       "location": "",
       "year": "",
       "category": "Urban life"
+    },
+    {
+      "image": "assets/img/fashion-mah-6.jpg",
+      "title": "Fashion portrait: a downward glance in red and white",
+      "caption": "A downward glance in red and white.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mah-9.jpg",
+      "title": "Fashion portrait: seated on the grass",
+      "caption": "Seated on the grass.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mah-66.jpg",
+      "title": "Fashion portrait: looking back over one shoulder",
+      "caption": "Looking back over one shoulder.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-mah-84.jpg",
+      "title": "Fashion portrait: under the trailing branches",
+      "caption": "Under the trailing branches.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-du-6.jpg",
+      "title": "Fashion portrait: between the brick pillars",
+      "caption": "Between the brick pillars.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-du-16.jpg",
+      "title": "Fashion portrait: sunflowers in the last light",
+      "caption": "Sunflowers in the last light.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-du-48.jpg",
+      "title": "Fashion portrait: petals in the air",
+      "caption": "Petals in the air.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-du-58.jpg",
+      "title": "Fashion portrait: along the red corridor",
+      "caption": "Along the red corridor.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-eka-6.jpg",
+      "title": "Fashion portrait: a quiet moment with a bangle",
+      "caption": "A quiet moment with a bangle.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-eka-10.jpg",
+      "title": "Fashion portrait: under the garden arch",
+      "caption": "Under the garden arch.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-eka-16.jpg",
+      "title": "Fashion portrait: perched in the brick window",
+      "caption": "Perched in the brick window.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-eka-32.jpg",
+      "title": "Fashion portrait: beneath the pale leaves",
+      "caption": "Beneath the pale leaves.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-9.jpg",
+      "title": "Fashion portrait: framed by white blossoms",
+      "caption": "Framed by white blossoms.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-33.jpg",
+      "title": "Fashion portrait: turning before the blue door",
+      "caption": "Turning before the blue door.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-42.jpg",
+      "title": "Fashion portrait: in profile by the old wall",
+      "caption": "In profile by the old wall.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-far-72.jpg",
+      "title": "Fashion portrait: a look back from the garden fence",
+      "caption": "A look back from the garden fence.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-hap-2.jpg",
+      "title": "Fashion portrait: light through hanging leaves",
+      "caption": "Light through hanging leaves.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-hap-36.jpg",
+      "title": "Fashion portrait: a long seat under the banyan",
+      "caption": "A long seat under the banyan.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-hap-46.jpg",
+      "title": "Fashion portrait: among the hanging roots",
+      "caption": "Among the hanging roots.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-hap-52.jpg",
+      "title": "Fashion portrait: on the sloping wall",
+      "caption": "On the sloping wall.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-ifz-16.jpg",
+      "title": "Fashion portrait: waiting on the old steps",
+      "caption": "Waiting on the old steps.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-ifz-60.jpg",
+      "title": "Fashion portrait: by the green shutters",
+      "caption": "By the green shutters.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
+    },
+    {
+      "image": "assets/img/fashion-ifz-96.jpg",
+      "title": "Fashion portrait: under the scalloped arch",
+      "caption": "Under the scalloped arch.",
+      "location": "",
+      "year": "2026",
+      "category": "Fashion"
     }
   ]
 }

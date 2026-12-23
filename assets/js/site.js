@@ -544,7 +544,12 @@
   /* ------------------------------------------------- photography page (grid) */
   /* Studio work sits behind its own filter so "All" stays documentary. */
   const NOT_IN_ALL = 'Fashion';
-  /* Mixed shapes leave ragged columns, so this filter gets equal tiles. The
+  /* The stylesheet sizes each frame by its shape, so every row ends level. */
+  const ratioOf = (src) => {
+    const entry = manifest[src.replace(/^\.\//, '')] || {};
+    return entry.w && entry.h ? (entry.w / entry.h).toFixed(3) : '1.5';
+  };
+  /* Aerial frames are all landscape, so this filter gets two equal columns. The
      lightbox still shows each frame uncropped. */
   const EVEN_GRID = 'Aerial';
   function renderGalleryPage(photos) {
@@ -574,7 +579,7 @@
 
     const paint = () => {
       grid.innerHTML = shown.map((photo, i) => `
-        <button class="frame" type="button" data-index="${i}" aria-label="Open photograph: ${esc(photo.caption || photo.title)}">${frameInner(photo)}
+        <button class="frame" type="button" style="--ratio:${ratioOf(photo.src)}" data-index="${i}" aria-label="Open photograph: ${esc(photo.caption || photo.title)}">${frameInner(photo)}
         </button>`).join('');
       /* The count is a live region so that pressing a filter says how many
          frames are left. Writing the same text it already holds would make a
