@@ -1073,6 +1073,350 @@
       "location": "",
       "year": "2026",
       "category": "Wildlife"
+    },
+    {
+      "image": "assets/img/photo-lane-walker.jpg",
+      "title": "An elderly man in white walking down a sunlit narrow street",
+      "caption": "Morning walk through the old lane.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-lane-rickshaw.jpg",
+      "title": "A man walking his cycle rickshaw through a narrow alley",
+      "caption": "Squeezing a rickshaw through.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-park-vendor.jpg",
+      "title": "An elderly vendor with a cap arranging goods on a tray under trees",
+      "caption": "A vendor and his tray.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-pavement-trader.jpg",
+      "title": "A street vendor sitting with small bottles and bamboo poles against a painted wall",
+      "caption": "Trade against a painted wall.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-cargo-tricycle.jpg",
+      "title": "A man pushing a loaded cargo tricycle along a city road",
+      "caption": "A heavy load, pushed by hand.",
+      "location": "",
+      "year": "2026",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-banyan-rest.jpg",
+      "title": "A man resting on a bench among hanging banyan roots",
+      "caption": "A pause under the banyan.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-vegetable-market.jpg",
+      "title": "Sellers and buyers around heaps of vegetables at a street market",
+      "caption": "Vegetables on the pavement.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-train-roof.jpg",
+      "title": "A green and white train carrying passengers on its roof",
+      "caption": "Riding on the roof.",
+      "location": "",
+      "year": "2022",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-fish-seller.jpg",
+      "title": "A white-bearded fish seller sitting behind rows of fish",
+      "caption": "Waiting for buyers.",
+      "location": "",
+      "year": "2021",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-mirror-seller.jpg",
+      "title": "Framed mirrors for sale on a roadside wall, reflecting the street",
+      "caption": "A wall of mirrors.",
+      "location": "",
+      "year": "2021",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-boy-repair.jpg",
+      "title": "A boy soldering at a workbench under a single bulb",
+      "caption": "Small hands at a workbench.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-traffic-above.jpg",
+      "title": "Cars, rickshaws and three-wheelers packed across a road, seen from above",
+      "caption": "Gridlock from above.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-blacksmith.jpg",
+      "title": "A man in a checked headcloth working with metal tools on the ground",
+      "caption": "Tools laid out on the grass.",
+      "location": "",
+      "year": "2025",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-two-children.jpg",
+      "title": "Two young children standing side by side against an evening sky",
+      "caption": "Two friends at sunset.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-fire-helicopter.jpg",
+      "title": "A helicopter carrying a firefighting bucket across a grey sky",
+      "caption": "Water on its way.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-rail-rescue.jpg",
+      "title": "Fire service members working where a bus and a locomotive collided at night",
+      "caption": "Rescuers at the wreck.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-burnt-shops.jpg",
+      "title": "Smoke rising from burnt shopfronts as a man picks through the debris",
+      "caption": "What the fire left.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-brickfield.jpg",
+      "title": "A lone worker among long rows of bricks at a brickfield",
+      "caption": "Rows of drying bricks.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-smokestacks.jpg",
+      "title": "Black and white view of a cargo boat before a line of smoking chimneys",
+      "caption": "Chimneys across the river.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-mud-boys.jpg",
+      "title": "Two children covered in mud standing on wet flats",
+      "caption": "Waist deep in silt.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-river-splash.jpg",
+      "title": "A boy leaping out of the water in a burst of spray",
+      "caption": "Cooling off in the river.",
+      "location": "",
+      "year": "2020",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-river-jump.jpg",
+      "title": "A boy jumping from a riverbank",
+      "caption": "Mid-air over the water.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-paddy-walk.jpg",
+      "title": "Three farm workers walking along a bund beside flooded fields at sunset",
+      "caption": "Back from the paddy.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-fog-cyclist.jpg",
+      "title": "A cyclist wrapped in a shawl on a misty road lined with palms",
+      "caption": "Cycling through winter fog.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-boatman-gold.jpg",
+      "title": "A man crouched on the prow of a boat against glittering water",
+      "caption": "The boatman at dusk.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-palm-reflection.jpg",
+      "title": "A date palm and the sun reflected in still water under an orange sky",
+      "caption": "A palm, doubled.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-blue-channel.jpg",
+      "title": "A long boat on a blue channel between pale sandbanks",
+      "caption": "A boat in the narrow channel.",
+      "location": "",
+      "year": "2021",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-green-boat.jpg",
+      "title": "A small boat carrying a leafy plant on flat green water",
+      "caption": "Green on green.",
+      "location": "",
+      "year": "2025",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-tree-tunnel.jpg",
+      "title": "A straight road running through an arch of tall trees",
+      "caption": "Under the canopy road.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-landing-boats.jpg",
+      "title": "Many boats moored at a muddy landing beside a stone embankment",
+      "caption": "Boats drawn up at the landing.",
+      "location": "",
+      "year": "2025",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-water-lily.jpg",
+      "title": "A white water lily among dark leaves",
+      "caption": "One white lily.",
+      "location": "",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-amber-river.jpg",
+      "title": "Silhouettes of small fishing boats on a wide river under an orange sky",
+      "caption": "Boats in the evening haze.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-buffalo-herd.jpg",
+      "title": "An aerial view of a herd crossing fields beside yellow mustard",
+      "caption": "A buffalo herd between mustard fields.",
+      "location": "",
+      "year": "",
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/photo-plough-pair.jpg",
+      "title": "A smiling farmer behind two yoked cattle, framed by maize leaves",
+      "caption": "Ploughing the wet field.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-plough-mud.jpg",
+      "title": "A farmer driving a pair of cattle through a flooded field",
+      "caption": "Turning the mud.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-hilsa-toss.jpg",
+      "title": "A man tossing a large fish from a boat in a spray of water",
+      "caption": "Unloading the catch.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-memorial-above.jpg",
+      "title": "An aerial view of a red brick memorial complex surrounded by trees and water",
+      "caption": "Red brick among the water.",
+      "location": "",
+      "year": "",
+      "category": "Aerial"
+    },
+    {
+      "image": "assets/img/photo-auto-stand.jpg",
+      "title": "A row of green three-wheelers parked along a roadside",
+      "caption": "Waiting at the stand.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-city-sunset.jpg",
+      "title": "A low sun over a dense skyline of rooftops and trees",
+      "caption": "The town at sundown.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-lift-net.jpg",
+      "title": "A fisher standing in the river raising a tall triangular net",
+      "caption": "Lifting the net.",
+      "location": "",
+      "year": "",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-rain-carts.jpg",
+      "title": "Two loaded carts on a rain-swept road seen from above",
+      "caption": "Colour in the downpour.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-mist-vendor.jpg",
+      "title": "A vendor carrying a tray on their head along a misty path",
+      "caption": "First round of the morning.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-horse-rider.jpg",
+      "title": "A shirtless boy riding a brown horse on a road",
+      "caption": "Riding bareback through town.",
+      "location": "",
+      "year": "",
+      "category": "Urban life"
     }
   ]
 }
