@@ -4,7 +4,6 @@
     "Environment",
     "Rivers",
     "Rural life",
-    "Work",
     "Urban life",
     "Reportage",
     "Culture",
@@ -83,7 +82,7 @@
       "caption": "Sparks in the dark.",
       "location": "",
       "year": "2021",
-      "category": "Work"
+      "category": "Reportage"
     },
     {
       "image": "assets/img/photo-sky-lantern.jpg",
@@ -382,158 +381,6 @@
       "category": "Rural life"
     },
     {
-      "image": "assets/img/photo-brickfield.jpg",
-      "title": "A lone worker among long rows of bricks at a brickfield",
-      "caption": "Rows of drying bricks.",
-      "location": "",
-      "year": "2021",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/street-brick-porter.jpg",
-      "title": "A porter balancing a basket of bricks on his head in front of a yellow ship hull",
-      "caption": "Bricks, carried on the head.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/street-scrap-worker.jpg",
-      "title": "A man crouching to work on metal parts among stacks of scrap",
-      "caption": "At work among scrap metal.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/street-street-sweeper.jpg",
-      "title": "A woman in pink sweeping a wide city road with a long broom in hazy light",
-      "caption": "Sweeping the empty road.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/street-fruit-seller.jpg",
-      "title": "An elderly fruit seller with a white beard in front of red Bengali wall lettering",
-      "caption": "A fruit seller against a painted wall.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-plastic-sorter.jpg",
-      "title": "A worker in a mask and yellow vest sorting plastic film in a heap of waste",
-      "caption": "Sorting plastic, piece by piece.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-shoe-repairer.jpg",
-      "title": "A man sitting on the ground repairing a shoe at night",
-      "caption": "Still working after dark.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-balloon-seller-night.jpg",
-      "title": "A balloon seller sitting among motorcycles with a large bunch of balloons",
-      "caption": "Balloons above the night traffic.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-fuchka-stall.jpg",
-      "title": "A vendor in a blue hair cover on the phone inside a yellow-lit snack stall",
-      "caption": "The fuchka stall, lit yellow.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-weaver.jpg",
-      "title": "A craftsman working, framed by the open weave of a cane piece",
-      "caption": "The weaver, seen through the weave.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-park-vendor.jpg",
-      "title": "An elderly vendor with a cap arranging goods on a tray under trees",
-      "caption": "A vendor and his tray.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-pavement-trader.jpg",
-      "title": "A street vendor sitting with small bottles and bamboo poles against a painted wall",
-      "caption": "Trade against a painted wall.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-cargo-tricycle.jpg",
-      "title": "A man pushing a loaded cargo tricycle along a city road",
-      "caption": "A heavy load, pushed by hand.",
-      "location": "",
-      "year": "2026",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-vegetable-market.jpg",
-      "title": "Sellers and buyers around heaps of vegetables at a street market",
-      "caption": "Vegetables on the pavement.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-fish-seller.jpg",
-      "title": "A white-bearded fish seller sitting behind rows of fish",
-      "caption": "Waiting for buyers.",
-      "location": "",
-      "year": "2021",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-mirror-seller.jpg",
-      "title": "Framed mirrors for sale on a roadside wall, reflecting the street",
-      "caption": "A wall of mirrors.",
-      "location": "",
-      "year": "2021",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-boy-repair.jpg",
-      "title": "A boy soldering at a workbench under a single bulb",
-      "caption": "Small hands at a workbench.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-blacksmith.jpg",
-      "title": "A man in a checked headcloth working with metal tools on the ground",
-      "caption": "Tools laid out on the grass.",
-      "location": "",
-      "year": "2025",
-      "category": "Work"
-    },
-    {
-      "image": "assets/img/photo-mist-vendor.jpg",
-      "title": "A vendor carrying a tray on their head along a misty path",
-      "caption": "First round of the morning.",
-      "location": "",
-      "year": "",
-      "category": "Work"
-    },
-    {
       "image": "assets/img/photo-garland-seller.jpg",
       "title": "A woman in a red headscarf holding strings of white flowers on a lit street at night",
       "caption": "Garlands under the night lights.",
@@ -652,6 +499,158 @@
       "location": "",
       "year": "",
       "category": "Urban life"
+    },
+    {
+      "image": "assets/img/photo-brickfield.jpg",
+      "title": "A lone worker among long rows of bricks at a brickfield",
+      "caption": "Rows of drying bricks.",
+      "location": "",
+      "year": "2021",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-brick-porter.jpg",
+      "title": "A porter balancing a basket of bricks on his head in front of a yellow ship hull",
+      "caption": "Bricks, carried on the head.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-scrap-worker.jpg",
+      "title": "A man crouching to work on metal parts among stacks of scrap",
+      "caption": "At work among scrap metal.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-street-sweeper.jpg",
+      "title": "A woman in pink sweeping a wide city road with a long broom in hazy light",
+      "caption": "Sweeping the empty road.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/street-fruit-seller.jpg",
+      "title": "An elderly fruit seller with a white beard in front of red Bengali wall lettering",
+      "caption": "A fruit seller against a painted wall.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-plastic-sorter.jpg",
+      "title": "A worker in a mask and yellow vest sorting plastic film in a heap of waste",
+      "caption": "Sorting plastic, piece by piece.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-shoe-repairer.jpg",
+      "title": "A man sitting on the ground repairing a shoe at night",
+      "caption": "Still working after dark.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-balloon-seller-night.jpg",
+      "title": "A balloon seller sitting among motorcycles with a large bunch of balloons",
+      "caption": "Balloons above the night traffic.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-fuchka-stall.jpg",
+      "title": "A vendor in a blue hair cover on the phone inside a yellow-lit snack stall",
+      "caption": "The fuchka stall, lit yellow.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-weaver.jpg",
+      "title": "A craftsman working, framed by the open weave of a cane piece",
+      "caption": "The weaver, seen through the weave.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-park-vendor.jpg",
+      "title": "An elderly vendor with a cap arranging goods on a tray under trees",
+      "caption": "A vendor and his tray.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-pavement-trader.jpg",
+      "title": "A street vendor sitting with small bottles and bamboo poles against a painted wall",
+      "caption": "Trade against a painted wall.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-cargo-tricycle.jpg",
+      "title": "A man pushing a loaded cargo tricycle along a city road",
+      "caption": "A heavy load, pushed by hand.",
+      "location": "",
+      "year": "2026",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-vegetable-market.jpg",
+      "title": "Sellers and buyers around heaps of vegetables at a street market",
+      "caption": "Vegetables on the pavement.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-fish-seller.jpg",
+      "title": "A white-bearded fish seller sitting behind rows of fish",
+      "caption": "Waiting for buyers.",
+      "location": "",
+      "year": "2021",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-mirror-seller.jpg",
+      "title": "Framed mirrors for sale on a roadside wall, reflecting the street",
+      "caption": "A wall of mirrors.",
+      "location": "",
+      "year": "2021",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-boy-repair.jpg",
+      "title": "A boy soldering at a workbench under a single bulb",
+      "caption": "Small hands at a workbench.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-blacksmith.jpg",
+      "title": "A man in a checked headcloth working with metal tools on the ground",
+      "caption": "Tools laid out on the grass.",
+      "location": "",
+      "year": "2025",
+      "category": "Reportage"
+    },
+    {
+      "image": "assets/img/photo-mist-vendor.jpg",
+      "title": "A vendor carrying a tray on their head along a misty path",
+      "caption": "First round of the morning.",
+      "location": "",
+      "year": "",
+      "category": "Reportage"
     },
     {
       "image": "assets/img/street-train-bus-crash.jpg",
@@ -1121,14 +1120,6 @@
       "image": "assets/img/fashion-maroon-print.jpg",
       "title": "Fashion portrait: maroon block print",
       "caption": "Maroon block print.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-red-sleeves-blue-light.jpg",
-      "title": "Fashion portrait: patterned sleeves under blue light",
-      "caption": "Patterned sleeves under blue light.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
@@ -1873,14 +1864,6 @@
       "image": "assets/img/fashion-ifz-60.jpg",
       "title": "Fashion portrait: by the green shutters",
       "caption": "By the green shutters.",
-      "location": "",
-      "year": "2026",
-      "category": "Fashion"
-    },
-    {
-      "image": "assets/img/fashion-ifz-96.jpg",
-      "title": "Fashion portrait: under the scalloped arch",
-      "caption": "Under the scalloped arch.",
       "location": "",
       "year": "2026",
       "category": "Fashion"
