@@ -7,7 +7,6 @@
     "Urban life",
     "Reportage",
     "Culture",
-    "Wildlife",
     "Aerial",
     "Fashion"
   ],
@@ -200,6 +199,70 @@
       "image": "assets/img/photo-water-lily.jpg",
       "title": "A white water lily among dark leaves",
       "caption": "One white lily.",
+      "location": "",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-macaque-forest-floor.jpg",
+      "title": "A macaque sitting on leaf litter between young plants",
+      "caption": "On the forest floor.",
+      "location": "",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-spotted-deer.jpg",
+      "title": "Close view of a spotted deer turning its head",
+      "caption": "A spotted deer, looking back.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-crocodile.jpg",
+      "title": "A crocodile with its mouth open, lying in green water",
+      "caption": "Jaws open at the surface.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-fiddler-crabs.jpg",
+      "title": "Two small red crabs and root tips on a grey mudflat",
+      "caption": "Two red crabs on the mud.",
+      "location": "Sundarbans",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-ducks-gold.jpg",
+      "title": "Two ducks on rippled water lit gold, one spreading its wings",
+      "caption": "Ducks on golden water.",
+      "location": "",
+      "year": "2020",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-cormorant.jpg",
+      "title": "A dark waterbird standing on a green mudflat beside a wide river",
+      "caption": "A waterbird on the flats.",
+      "location": "",
+      "year": "2020",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-deer-antler.jpg",
+      "title": "A spotted deer with an antler looking towards the camera",
+      "caption": "One antler, close.",
+      "location": "",
+      "year": "2026",
+      "category": "Environment"
+    },
+    {
+      "image": "assets/img/photo-bird-bare-branch.jpg",
+      "title": "Silhouette of a bird perched on a bare branch against an orange and blue sky",
+      "caption": "A bird against the evening sky.",
       "location": "",
       "year": "2026",
       "category": "Environment"
@@ -923,94 +986,6 @@
       "location": "",
       "year": "2021",
       "category": "Culture"
-    },
-    {
-      "image": "assets/img/photo-macaque-and-infant.jpg",
-      "title": "A rhesus macaque sitting with an infant clinging to its chest, dark forest behind",
-      "caption": "A macaque holds its infant close.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-spotted-deer.jpg",
-      "title": "Close view of a spotted deer turning its head",
-      "caption": "A spotted deer, looking back.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-crocodile.jpg",
-      "title": "A crocodile with its mouth open, lying in green water",
-      "caption": "Jaws open at the surface.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-fiddler-crabs.jpg",
-      "title": "Two small red crabs and root tips on a grey mudflat",
-      "caption": "Two red crabs on the mud.",
-      "location": "Sundarbans",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-ducks-gold.jpg",
-      "title": "Two ducks on rippled water lit gold, one spreading its wings",
-      "caption": "Ducks on golden water.",
-      "location": "",
-      "year": "2020",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-cormorant.jpg",
-      "title": "A dark waterbird standing on a green mudflat beside a wide river",
-      "caption": "A waterbird on the flats.",
-      "location": "",
-      "year": "2020",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-macaque-grass.jpg",
-      "title": "A macaque sitting upright on grass at dusk",
-      "caption": "A macaque in the clearing.",
-      "location": "",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-macaque-driftwood.jpg",
-      "title": "A macaque resting among piled driftwood",
-      "caption": "Among the driftwood.",
-      "location": "",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-macaque-forest-floor.jpg",
-      "title": "A macaque sitting on leaf litter between young plants",
-      "caption": "On the forest floor.",
-      "location": "",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-deer-antler.jpg",
-      "title": "A spotted deer with an antler looking towards the camera",
-      "caption": "One antler, close.",
-      "location": "",
-      "year": "2026",
-      "category": "Wildlife"
-    },
-    {
-      "image": "assets/img/photo-bird-bare-branch.jpg",
-      "title": "Silhouette of a bird perched on a bare branch against an orange and blue sky",
-      "caption": "A bird against the evening sky.",
-      "location": "",
-      "year": "2026",
-      "category": "Wildlife"
     },
     {
       "image": "assets/img/photo-aerial-mustard-fields.jpg",
