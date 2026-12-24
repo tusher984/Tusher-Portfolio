@@ -437,12 +437,12 @@ collections:
             name: "phone"
             widget: "string"
             required: false
-            hint: "Digits only, with the country code: +8801303043314"
+            hint: "Digits only, with the country code: +8801700000000"
           - label: "Phone number — as shown"
             name: "phone_display"
             widget: "string"
             required: false
-            hint: "How it should look on the page: +880 1303 043314"
+            hint: "How it should look on the page: +880 1700 000000"
           - label: "Address — first line"
             name: "location_line_1"
             widget: "string"
@@ -464,5 +464,6 @@ collections:
           - {label: "X / Twitter", name: "twitter", widget: "string", required: false, hint: "Full address. Leave empty to hide."}
           - {label: "Instagram", name: "instagram", widget: "string", required: false, hint: "Full address. Leave empty to hide."}
           - {label: "Facebook", name: "facebook", widget: "string", required: false, hint: "Full address. Leave empty to hide."}
+          - {label: "WhatsApp", name: "whatsapp", widget: "string", required: false, hint: "Username link (https://wa.me/yourusername), so no number is shown. Leave empty to hide."}
           - {label: "YouTube", name: "youtube", widget: "string", required: false, hint: "Full address. Leave empty to hide."}
           - {label: "Other website", name: "website", widget: "string", required: false, hint: "Full address. Leave empty to hide."}

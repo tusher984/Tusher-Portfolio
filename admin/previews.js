@@ -327,7 +327,7 @@
   /* ------------------------------------------- 9 · contact details & socials */
   var SOCIALS = [
     ['linkedin', 'LinkedIn'], ['twitter', 'X'], ['instagram', 'Instagram'],
-    ['facebook', 'Facebook'], ['youtube', 'YouTube'], ['website', 'Website']
+    ['facebook', 'Facebook'], ['whatsapp', 'WhatsApp'], ['youtube', 'YouTube'], ['website', 'Website']
   ];
 
   register('profile', function (d) {

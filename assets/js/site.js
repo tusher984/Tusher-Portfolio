@@ -502,7 +502,7 @@
   /* ----------------------------------------------------------------- contact */
   const SOCIALS = [
     ['linkedin', 'LinkedIn'], ['twitter', 'X'], ['instagram', 'Instagram'],
-    ['facebook', 'Facebook'], ['youtube', 'YouTube'], ['website', 'Website']
+    ['facebook', 'Facebook'], ['whatsapp', 'WhatsApp'], ['youtube', 'YouTube'], ['website', 'Website']
   ];
 
   function renderContact(site, profile) {
