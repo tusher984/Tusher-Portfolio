@@ -112,6 +112,9 @@
      downloads the 960px copy it has no use for. */
   const STRIP_SIZES = '(max-width: 640px) 31vw, (max-width: 1240px) 18vw, 230px';
   let manifest = {};
+  const imageInfo = (src) => manifest[src.replace(/^\.\//, '')] || {};
+  const srcsetFor = (variants) => variants.map(([w, , path]) => `${path} ${w}w`).join(', ');
+  const siteRoot = new URL('../../', document.currentScript.src);
 
   const loadManifest = async () => {
     try {
@@ -126,10 +129,10 @@
      not in the manifest yet, so it falls back to the original file. It works —
      it is just heavier until the script is run again. */
   const imgAttrs = (src, sizes = PHOTO_SIZES) => {
-    const entry = manifest[src.replace(/^\.\//, '')];
-    const variants = entry ? listOf(entry.v) : [];
+    const entry = imageInfo(src);
+    const variants = listOf(entry.v);
     if (!variants.length) return ` src="${esc(src)}"`;
-    const srcset = variants.map(([w, , path]) => `${path} ${w}w`).join(', ');
+    const srcset = srcsetFor(variants);
     const fallback = variants[Math.min(1, variants.length - 1)][2];
     return ` src="${esc(fallback)}" srcset="${esc(srcset)}" sizes="${esc(sizes)}"` +
            ` width="${Number(entry.w) || ''}" height="${Number(entry.h) || ''}"`;
@@ -141,7 +144,7 @@
      an unchanged file costs a 304 rather than a fresh download. */
   const loadJSON = async (name) => {
     try {
-      const res = await fetch(`./content/${name}.json`, { cache: 'no-cache' });
+      const res = await fetch(new URL(`content/${name}.json`, siteRoot), { cache: 'no-cache' });
       if (!res.ok) return {};
       return (await res.json()) || {};
     } catch (err) {
@@ -184,8 +187,8 @@
   /* Same manifest lookup as imgAttrs, but for an element already on the page. */
   const applyImg = (el, src, sizes) => {
     if (!el || !src) return;
-    const entry = manifest[src.replace(/^\.\//, '')];
-    const variants = entry ? listOf(entry.v) : [];
+    const entry = imageInfo(src);
+    const variants = listOf(entry.v);
     if (!variants.length) {
       /* A freshly uploaded picture has no derivatives and, more to the point,
          no known shape — so the old dimensions have to go with them. */
@@ -193,7 +196,7 @@
       el.setAttribute('src', src);
       return;
     }
-    el.setAttribute('srcset', variants.map(([w, , path]) => `${path} ${w}w`).join(', '));
+    el.setAttribute('srcset', srcsetFor(variants));
     el.setAttribute('sizes', sizes);
     el.setAttribute('src', variants[Math.min(1, variants.length - 1)][2]);
     if (entry.w) el.setAttribute('width', String(entry.w));
@@ -546,7 +549,7 @@
   const NOT_IN_ALL = 'Fashion';
   /* The stylesheet sizes each frame by its shape, so every row ends level. */
   const ratioOf = (src) => {
-    const entry = manifest[src.replace(/^\.\//, '')] || {};
+    const entry = imageInfo(src);
     return entry.w && entry.h ? (entry.w / entry.h).toFixed(3) : '1.5';
   };
   /* Aerial frames are all landscape, so this filter gets two equal columns. The
@@ -611,13 +614,6 @@
   }
 
   /* --------------------------------------------------------------- lightbox */
-  /* The largest derivative, not the original — a 16 MB camera file is not a
-     web page. */
-  const variantsFor = (src) => {
-    const entry = manifest[src.replace(/^\.\//, '')];
-    return entry ? listOf(entry.v) : [];
-  };
-
   const FOCUSABLE = 'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])';
 
   function setupLightbox(grid, getItems) {
@@ -637,9 +633,9 @@
       if (!items.length) return;
       at = (index + items.length) % items.length;
       const photo = items[at];
-      const variants = variantsFor(photo.src);
+      const variants = listOf(imageInfo(photo.src).v);
       if (variants.length) {
-        img.srcset = variants.map(([w, , path]) => `${path} ${w}w`).join(', ');
+        img.srcset = srcsetFor(variants);
         img.sizes = '(max-width: 900px) 92vw, 1100px';
         img.src = variants[variants.length - 1][2];
       } else {
@@ -655,9 +651,9 @@
       count.textContent = `${at + 1} / ${items.length}`;
     };
 
-    const open = (index) => {
-      opener = document.activeElement;
-      show(index);
+    const open = (item) => {
+      opener = item;
+      show(Number(item.dataset.index));
       box.classList.add('is-open');
       box.setAttribute('aria-hidden', 'false');
       document.body.style.overflow = 'hidden';
@@ -665,17 +661,18 @@
     };
 
     const close = () => {
+      opener?.focus();
       box.classList.remove('is-open');
       box.setAttribute('aria-hidden', 'true');
       document.body.style.overflow = '';
       img.removeAttribute('srcset');
-      img.src = '';
-      if (opener && opener.focus) opener.focus();
+      img.removeAttribute('sizes');
+      img.removeAttribute('src');
     };
 
     grid.addEventListener('click', (event) => {
       const item = event.target.closest('[data-index]');
-      if (item) open(Number(item.dataset.index));
+      if (item) open(item);
     });
 
     closeBtn.addEventListener('click', close);
@@ -905,7 +902,7 @@
     const page = PAGES[whichPage()] || PAGES.home;
 
     try {
-      const [content] = await Promise.all([loadAll(page.files), loadManifest()]);
+      const [content] = await Promise.all([loadAll(page.files), page.files.includes('photos') && loadManifest()]);
       page.render(content);
     } catch (err) {
       /* The HTML already carries the whole page. A failed render costs the
